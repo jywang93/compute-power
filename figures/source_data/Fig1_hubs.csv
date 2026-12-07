@@ -1,0 +1,1801 @@
+year,hub,source,anomaly_pct
+1951,Beijing–Tianjin–Hebei,Wind,1.4219092732997263
+1951,Beijing–Tianjin–Hebei,Solar PV,-5.9705596230185565
+1951,Beijing–Tianjin–Hebei,Inflow-based hydro,282.3354095439615
+1951,Inner Mongolia,Wind,3.352427628253829
+1951,Inner Mongolia,Solar PV,-1.4853934159828275
+1951,Inner Mongolia,Inflow-based hydro,58.90530201642885
+1951,Gansu,Wind,-0.2865765470283721
+1951,Gansu,Solar PV,-1.7522312058382283
+1951,Gansu,Inflow-based hydro,53.433161117288755
+1951,Ningxia,Wind,6.411704088596726
+1951,Ningxia,Solar PV,-3.8197264751427595
+1951,Ningxia,Inflow-based hydro,53.433161117288684
+1951,Chengdu–Chongqing,Wind,1.6951953966789501
+1951,Chengdu–Chongqing,Solar PV,-3.306096947495263
+1951,Chengdu–Chongqing,Inflow-based hydro,27.05572142153574
+1951,Guizhou,Wind,13.049720685096688
+1951,Guizhou,Solar PV,-9.042763690898703
+1951,Guizhou,Inflow-based hydro,53.21924634728161
+1951,Yangtze River Delta,Wind,21.86153834153439
+1951,Yangtze River Delta,Solar PV,-6.253660643828763
+1951,Yangtze River Delta,Inflow-based hydro,43.58701412315327
+1951,Guangdong–HK–Macao,Wind,6.9677625054827885
+1951,Guangdong–HK–Macao,Solar PV,-3.940783222259381
+1951,Guangdong–HK–Macao,Inflow-based hydro,29.871171799509668
+1952,Beijing–Tianjin–Hebei,Wind,-5.256405379868001
+1952,Beijing–Tianjin–Hebei,Solar PV,-8.37813903427116
+1952,Beijing–Tianjin–Hebei,Inflow-based hydro,298.8026575514268
+1952,Inner Mongolia,Wind,1.494778360864113
+1952,Inner Mongolia,Solar PV,-1.2389117213766787
+1952,Inner Mongolia,Inflow-based hydro,34.897614883734505
+1952,Gansu,Wind,0.4495909270591847
+1952,Gansu,Solar PV,-1.6862670308626204
+1952,Gansu,Inflow-based hydro,27.558213932670263
+1952,Ningxia,Wind,4.864349795558653
+1952,Ningxia,Solar PV,-2.842419349978065
+1952,Ningxia,Inflow-based hydro,27.558213932670238
+1952,Chengdu–Chongqing,Wind,11.19129210239338
+1952,Chengdu–Chongqing,Solar PV,-5.537275463513569
+1952,Chengdu–Chongqing,Inflow-based hydro,16.401433143691403
+1952,Guizhou,Wind,31.30607423919949
+1952,Guizhou,Solar PV,-4.055133480878026
+1952,Guizhou,Inflow-based hydro,23.45388801989263
+1952,Yangtze River Delta,Wind,19.321276099936902
+1952,Yangtze River Delta,Solar PV,-15.358456784434903
+1952,Yangtze River Delta,Inflow-based hydro,87.22328587531483
+1952,Guangdong–HK–Macao,Wind,2.4937884655602316
+1952,Guangdong–HK–Macao,Solar PV,1.400684722549217
+1952,Guangdong–HK–Macao,Inflow-based hydro,-10.547866234781534
+1953,Beijing–Tianjin–Hebei,Wind,-19.750191240355306
+1953,Beijing–Tianjin–Hebei,Solar PV,-10.571717243727196
+1953,Beijing–Tianjin–Hebei,Inflow-based hydro,336.6860225164181
+1953,Inner Mongolia,Wind,-10.669509989543824
+1953,Inner Mongolia,Solar PV,-3.5272111224329494
+1953,Inner Mongolia,Inflow-based hydro,75.84353656433356
+1953,Gansu,Wind,2.596974748238501
+1953,Gansu,Solar PV,-6.123086107632392
+1953,Gansu,Inflow-based hydro,64.40263747707277
+1953,Ningxia,Wind,5.331469517412102
+1953,Ningxia,Solar PV,-10.836357210870917
+1953,Ningxia,Inflow-based hydro,64.40263747707273
+1953,Chengdu–Chongqing,Wind,1.3118799970672779
+1953,Chengdu–Chongqing,Solar PV,-6.250262453465771
+1953,Chengdu–Chongqing,Inflow-based hydro,-4.466267465013107
+1953,Guizhou,Wind,46.69253806920588
+1953,Guizhou,Solar PV,-3.556937271011118
+1953,Guizhou,Inflow-based hydro,-9.956819123543637
+1953,Yangtze River Delta,Wind,11.745488772696744
+1953,Yangtze River Delta,Solar PV,-10.260304524769204
+1953,Yangtze River Delta,Inflow-based hydro,95.33606581451153
+1953,Guangdong–HK–Macao,Wind,5.7788339196688465
+1953,Guangdong–HK–Macao,Solar PV,1.8406435866985316
+1953,Guangdong–HK–Macao,Inflow-based hydro,-68.71945437859095
+1954,Beijing–Tianjin–Hebei,Wind,-14.550674472948055
+1954,Beijing–Tianjin–Hebei,Solar PV,-13.941157730962672
+1954,Beijing–Tianjin–Hebei,Inflow-based hydro,1198.1123945290512
+1954,Inner Mongolia,Wind,-11.451949700258002
+1954,Inner Mongolia,Solar PV,-2.5113343556600554
+1954,Inner Mongolia,Inflow-based hydro,94.59242417999454
+1954,Gansu,Wind,-7.388609443865679
+1954,Gansu,Solar PV,-2.4259413151805465
+1954,Gansu,Inflow-based hydro,81.96334043785507
+1954,Ningxia,Wind,-10.675816036430952
+1954,Ningxia,Solar PV,-3.3739131220777763
+1954,Ningxia,Inflow-based hydro,81.96334043785505
+1954,Chengdu–Chongqing,Wind,7.52811870553598
+1954,Chengdu–Chongqing,Solar PV,-4.822022316413399
+1954,Chengdu–Chongqing,Inflow-based hydro,5.549466591488006
+1954,Guizhou,Wind,34.844196150998606
+1954,Guizhou,Solar PV,-3.5538346995939163
+1954,Guizhou,Inflow-based hydro,25.46758566048353
+1954,Yangtze River Delta,Wind,15.768119959879634
+1954,Yangtze River Delta,Solar PV,-12.833490742186804
+1954,Yangtze River Delta,Inflow-based hydro,180.6219824137999
+1954,Guangdong–HK–Macao,Wind,20.91710759492118
+1954,Guangdong–HK–Macao,Solar PV,7.772603501467312
+1954,Guangdong–HK–Macao,Inflow-based hydro,-77.78741227908252
+1955,Beijing–Tianjin–Hebei,Wind,-5.8349552849130575
+1955,Beijing–Tianjin–Hebei,Solar PV,-6.873181720307486
+1955,Beijing–Tianjin–Hebei,Inflow-based hydro,422.905382950402
+1955,Inner Mongolia,Wind,2.1382536912519123
+1955,Inner Mongolia,Solar PV,-0.999549531927113
+1955,Inner Mongolia,Inflow-based hydro,88.03330978565602
+1955,Gansu,Wind,-1.6774303608778407
+1955,Gansu,Solar PV,-0.9238946494230738
+1955,Gansu,Inflow-based hydro,82.83285861975816
+1955,Ningxia,Wind,4.729397973415739
+1955,Ningxia,Solar PV,-1.122887552056584
+1955,Ningxia,Inflow-based hydro,82.83285861975816
+1955,Chengdu–Chongqing,Wind,-6.415107930936681
+1955,Chengdu–Chongqing,Solar PV,-0.1471383073599286
+1955,Chengdu–Chongqing,Inflow-based hydro,19.996792423634304
+1955,Guizhou,Wind,22.658750017956898
+1955,Guizhou,Solar PV,2.705053338511987
+1955,Guizhou,Inflow-based hydro,44.25553394296884
+1955,Yangtze River Delta,Wind,11.428212213088496
+1955,Yangtze River Delta,Solar PV,-0.17905029623214164
+1955,Yangtze River Delta,Inflow-based hydro,51.96452054198486
+1955,Guangdong–HK–Macao,Wind,2.7291860350207697
+1955,Guangdong–HK–Macao,Solar PV,13.920993993758524
+1955,Guangdong–HK–Macao,Inflow-based hydro,-61.998092131408235
+1956,Beijing–Tianjin–Hebei,Wind,-3.8745999110911256
+1956,Beijing–Tianjin–Hebei,Solar PV,-4.002748151024116
+1956,Beijing–Tianjin–Hebei,Inflow-based hydro,430.9488137205433
+1956,Inner Mongolia,Wind,-0.20629333768151792
+1956,Inner Mongolia,Solar PV,0.9448431145727021
+1956,Inner Mongolia,Inflow-based hydro,45.71117062190056
+1956,Gansu,Wind,0.03742099533183829
+1956,Gansu,Solar PV,2.529956038474457
+1956,Gansu,Inflow-based hydro,36.99842358357461
+1956,Ningxia,Wind,-6.4155004105404085
+1956,Ningxia,Solar PV,2.81685789738364
+1956,Ningxia,Inflow-based hydro,36.99842358357461
+1956,Chengdu–Chongqing,Wind,-5.192612497431637
+1956,Chengdu–Chongqing,Solar PV,3.05617779315428
+1956,Chengdu–Chongqing,Inflow-based hydro,8.330632860024668
+1956,Guizhou,Wind,15.02072671981949
+1956,Guizhou,Solar PV,4.927755679586143
+1956,Guizhou,Inflow-based hydro,1.0994816428881782
+1956,Yangtze River Delta,Wind,19.214217362520024
+1956,Yangtze River Delta,Solar PV,-0.040174733190312395
+1956,Yangtze River Delta,Inflow-based hydro,57.96485649062324
+1956,Guangdong–HK–Macao,Wind,20.683970162018596
+1956,Guangdong–HK–Macao,Solar PV,11.344691151096908
+1956,Guangdong–HK–Macao,Inflow-based hydro,-85.71923845269774
+1957,Beijing–Tianjin–Hebei,Wind,-0.48312842449950155
+1957,Beijing–Tianjin–Hebei,Solar PV,1.2620545625580348
+1957,Beijing–Tianjin–Hebei,Inflow-based hydro,114.91871281320707
+1957,Inner Mongolia,Wind,-0.6439212386563087
+1957,Inner Mongolia,Solar PV,1.9105305272370199
+1957,Inner Mongolia,Inflow-based hydro,22.242332399319587
+1957,Gansu,Wind,-2.916209344381504
+1957,Gansu,Solar PV,4.525486588533623
+1957,Gansu,Inflow-based hydro,22.35276659971237
+1957,Ningxia,Wind,-9.227852534565063
+1957,Ningxia,Solar PV,4.324317286202506
+1957,Ningxia,Inflow-based hydro,22.352766599712393
+1957,Chengdu–Chongqing,Wind,-5.649062254276183
+1957,Chengdu–Chongqing,Solar PV,0.08046013329532364
+1957,Chengdu–Chongqing,Inflow-based hydro,34.12608542840054
+1957,Guizhou,Wind,1.7584236875456405
+1957,Guizhou,Solar PV,-8.050839938708787
+1957,Guizhou,Inflow-based hydro,9.381375561760352
+1957,Yangtze River Delta,Wind,-0.390703774487855
+1957,Yangtze River Delta,Solar PV,-0.9414519056876847
+1957,Yangtze River Delta,Inflow-based hydro,69.94261684787213
+1957,Guangdong–HK–Macao,Wind,7.744450478443454
+1957,Guangdong–HK–Macao,Solar PV,-1.4771988924746404
+1957,Guangdong–HK–Macao,Inflow-based hydro,5.480396572135349
+1958,Beijing–Tianjin–Hebei,Wind,2.4362941254014725
+1958,Beijing–Tianjin–Hebei,Solar PV,-1.6774782842352232
+1958,Beijing–Tianjin–Hebei,Inflow-based hydro,85.63039026079404
+1958,Inner Mongolia,Wind,4.0205162092680435
+1958,Inner Mongolia,Solar PV,-0.14405812002619145
+1958,Inner Mongolia,Inflow-based hydro,58.39891373577992
+1958,Gansu,Wind,-0.7493403903924056
+1958,Gansu,Solar PV,1.1670530369345622
+1958,Gansu,Inflow-based hydro,55.58269030045282
+1958,Ningxia,Wind,0.27029633415200927
+1958,Ningxia,Solar PV,0.6448581740492232
+1958,Ningxia,Inflow-based hydro,55.58269030045284
+1958,Chengdu–Chongqing,Wind,1.5342675245679338
+1958,Chengdu–Chongqing,Solar PV,0.17259998909220364
+1958,Chengdu–Chongqing,Inflow-based hydro,9.68176629705113
+1958,Guizhou,Wind,20.18051014844735
+1958,Guizhou,Solar PV,4.528729745725446
+1958,Guizhou,Inflow-based hydro,-12.26993875712854
+1958,Yangtze River Delta,Wind,4.836062266690444
+1958,Yangtze River Delta,Solar PV,2.137188087457309
+1958,Yangtze River Delta,Inflow-based hydro,-17.713400374972498
+1958,Guangdong–HK–Macao,Wind,13.96982978975776
+1958,Guangdong–HK–Macao,Solar PV,9.462415527018276
+1958,Guangdong–HK–Macao,Inflow-based hydro,-55.416726683005834
+1959,Beijing–Tianjin–Hebei,Wind,-6.813414854740496
+1959,Beijing–Tianjin–Hebei,Solar PV,-3.7250879541890214
+1959,Beijing–Tianjin–Hebei,Inflow-based hydro,355.1278453967223
+1959,Inner Mongolia,Wind,-1.7625954421912282
+1959,Inner Mongolia,Solar PV,-0.975087512588868
+1959,Inner Mongolia,Inflow-based hydro,32.838578057573464
+1959,Gansu,Wind,0.6285850563297668
+1959,Gansu,Solar PV,3.7794880266713404
+1959,Gansu,Inflow-based hydro,25.31642420696103
+1959,Ningxia,Wind,0.5318450273272823
+1959,Ningxia,Solar PV,3.3943112052683855
+1959,Ningxia,Inflow-based hydro,25.31642420696103
+1959,Chengdu–Chongqing,Wind,4.442015656050091
+1959,Chengdu–Chongqing,Solar PV,6.049993908017903
+1959,Chengdu–Chongqing,Inflow-based hydro,-8.235946044219721
+1959,Guizhou,Wind,15.473327445980933
+1959,Guizhou,Solar PV,9.194201164403704
+1959,Guizhou,Inflow-based hydro,-17.76586945586802
+1959,Yangtze River Delta,Wind,6.255835270745336
+1959,Yangtze River Delta,Solar PV,4.337846152956737
+1959,Yangtze River Delta,Inflow-based hydro,-29.33832301579409
+1959,Guangdong–HK–Macao,Wind,5.628545923285189
+1959,Guangdong–HK–Macao,Solar PV,0.35866248812204127
+1959,Guangdong–HK–Macao,Inflow-based hydro,48.527861959011865
+1960,Beijing–Tianjin–Hebei,Wind,3.709936091713506
+1960,Beijing–Tianjin–Hebei,Solar PV,-0.9604962300688857
+1960,Beijing–Tianjin–Hebei,Inflow-based hydro,44.03964139638268
+1960,Inner Mongolia,Wind,4.700550447435847
+1960,Inner Mongolia,Solar PV,1.0199692466070553
+1960,Inner Mongolia,Inflow-based hydro,-11.024688641972935
+1960,Gansu,Wind,6.726853746482342
+1960,Gansu,Solar PV,2.8289016199804395
+1960,Gansu,Inflow-based hydro,-11.98367607852977
+1960,Ningxia,Wind,7.053471612429751
+1960,Ningxia,Solar PV,2.553423792105458
+1960,Ningxia,Inflow-based hydro,-11.983676078529736
+1960,Chengdu–Chongqing,Wind,2.780041431768865
+1960,Chengdu–Chongqing,Solar PV,-0.9264859252120172
+1960,Chengdu–Chongqing,Inflow-based hydro,3.6912026441714874
+1960,Guizhou,Wind,14.92806740280841
+1960,Guizhou,Solar PV,-1.9815880408707964
+1960,Guizhou,Inflow-based hydro,-3.8428886824873554
+1960,Yangtze River Delta,Wind,15.303826824382272
+1960,Yangtze River Delta,Solar PV,-0.7901723387556459
+1960,Yangtze River Delta,Inflow-based hydro,-8.629825754028609
+1960,Guangdong–HK–Macao,Wind,13.166635343598276
+1960,Guangdong–HK–Macao,Solar PV,1.464806266448071
+1960,Guangdong–HK–Macao,Inflow-based hydro,7.5263411111873735
+1961,Beijing–Tianjin–Hebei,Wind,0.11457793644356062
+1961,Beijing–Tianjin–Hebei,Solar PV,-4.73391856301123
+1961,Beijing–Tianjin–Hebei,Inflow-based hydro,121.12331849017255
+1961,Inner Mongolia,Wind,3.3392405227283373
+1961,Inner Mongolia,Solar PV,0.11165571434494925
+1961,Inner Mongolia,Inflow-based hydro,23.2475027035129
+1961,Gansu,Wind,-0.9895386500640924
+1961,Gansu,Solar PV,1.9892993374690526
+1961,Gansu,Inflow-based hydro,14.112391563216242
+1961,Ningxia,Wind,5.9350592976003425
+1961,Ningxia,Solar PV,-0.24081575086124518
+1961,Ningxia,Inflow-based hydro,14.112391563216198
+1961,Chengdu–Chongqing,Wind,3.983640404770461
+1961,Chengdu–Chongqing,Solar PV,1.1215787723639181
+1961,Chengdu–Chongqing,Inflow-based hydro,6.448152528676876
+1961,Guizhou,Wind,12.44248258955678
+1961,Guizhou,Solar PV,-0.6542526843577257
+1961,Guizhou,Inflow-based hydro,21.522479933862027
+1961,Yangtze River Delta,Wind,11.974243897955672
+1961,Yangtze River Delta,Solar PV,-2.3656437649597573
+1961,Yangtze River Delta,Inflow-based hydro,-9.87804645474034
+1961,Guangdong–HK–Macao,Wind,6.961128549516404
+1961,Guangdong–HK–Macao,Solar PV,-4.1327716221770565
+1961,Guangdong–HK–Macao,Inflow-based hydro,65.82710871954198
+1962,Beijing–Tianjin–Hebei,Wind,6.029072470713692
+1962,Beijing–Tianjin–Hebei,Solar PV,1.707789757941014
+1962,Beijing–Tianjin–Hebei,Inflow-based hydro,40.9359544022915
+1962,Inner Mongolia,Wind,0.5783104514955895
+1962,Inner Mongolia,Solar PV,2.671313748045101
+1962,Inner Mongolia,Inflow-based hydro,19.405112364213895
+1962,Gansu,Wind,0.693248072343633
+1962,Gansu,Solar PV,4.234782541653748
+1962,Gansu,Inflow-based hydro,17.779094312392484
+1962,Ningxia,Wind,-1.47983233144644
+1962,Ningxia,Solar PV,5.990798466715241
+1962,Ningxia,Inflow-based hydro,17.77909431239251
+1962,Chengdu–Chongqing,Wind,-4.443045659404832
+1962,Chengdu–Chongqing,Solar PV,1.6884464823341938
+1962,Chengdu–Chongqing,Inflow-based hydro,17.954018668118543
+1962,Guizhou,Wind,17.525308212170778
+1962,Guizhou,Solar PV,2.2921703297089646
+1962,Guizhou,Inflow-based hydro,8.145276525816069
+1962,Yangtze River Delta,Wind,10.988007806960853
+1962,Yangtze River Delta,Solar PV,3.825479641480589
+1962,Yangtze River Delta,Inflow-based hydro,14.408316897758212
+1962,Guangdong–HK–Macao,Wind,14.375259980431455
+1962,Guangdong–HK–Macao,Solar PV,6.35392080728665
+1962,Guangdong–HK–Macao,Inflow-based hydro,6.033675752374679
+1963,Beijing–Tianjin–Hebei,Wind,4.20388536815397
+1963,Beijing–Tianjin–Hebei,Solar PV,-1.831580831034152
+1963,Beijing–Tianjin–Hebei,Inflow-based hydro,-3.5714666540167306
+1963,Inner Mongolia,Wind,4.773818583352218
+1963,Inner Mongolia,Solar PV,-0.5880522496145679
+1963,Inner Mongolia,Inflow-based hydro,36.11150460953863
+1963,Gansu,Wind,0.7307516235562472
+1963,Gansu,Solar PV,1.670959846757336
+1963,Gansu,Inflow-based hydro,37.442672232755726
+1963,Ningxia,Wind,7.987067620397381
+1963,Ningxia,Solar PV,1.3357649873551258
+1963,Ningxia,Inflow-based hydro,37.44267223275577
+1963,Chengdu–Chongqing,Wind,-2.2868389817530477
+1963,Chengdu–Chongqing,Solar PV,2.699294585377854
+1963,Chengdu–Chongqing,Inflow-based hydro,0.4703572466851158
+1963,Guizhou,Wind,15.052984817968863
+1963,Guizhou,Solar PV,5.543500591651829
+1963,Guizhou,Inflow-based hydro,-12.226447047685474
+1963,Yangtze River Delta,Wind,4.358618274605575
+1963,Yangtze River Delta,Solar PV,1.1100008231570424
+1963,Yangtze River Delta,Inflow-based hydro,34.394642417849106
+1963,Guangdong–HK–Macao,Wind,-1.3314328588585833
+1963,Guangdong–HK–Macao,Solar PV,15.678561445089056
+1963,Guangdong–HK–Macao,Inflow-based hydro,-80.35383539017063
+1964,Beijing–Tianjin–Hebei,Wind,-21.036859137816364
+1964,Beijing–Tianjin–Hebei,Solar PV,-9.72943928648695
+1964,Beijing–Tianjin–Hebei,Inflow-based hydro,198.22847562840317
+1964,Inner Mongolia,Wind,-5.859933011691821
+1964,Inner Mongolia,Solar PV,-2.3419713146501375
+1964,Inner Mongolia,Inflow-based hydro,79.80279466214482
+1964,Gansu,Wind,-4.971341586275335
+1964,Gansu,Solar PV,-3.2601749506109723
+1964,Gansu,Inflow-based hydro,79.45983159004399
+1964,Ningxia,Wind,-1.5050426359748736
+1964,Ningxia,Solar PV,-6.459542963120257
+1964,Ningxia,Inflow-based hydro,79.45983159004402
+1964,Chengdu–Chongqing,Wind,8.750937950837878
+1964,Chengdu–Chongqing,Solar PV,-3.956403457536062
+1964,Chengdu–Chongqing,Inflow-based hydro,6.3100229954605735
+1964,Guizhou,Wind,22.75361501541051
+1964,Guizhou,Solar PV,-5.829743412554467
+1964,Guizhou,Inflow-based hydro,55.8828640989133
+1964,Yangtze River Delta,Wind,4.8921586413496865
+1964,Yangtze River Delta,Solar PV,-5.6779855185680965
+1964,Yangtze River Delta,Inflow-based hydro,51.05368863356752
+1964,Guangdong–HK–Macao,Wind,23.40421825950374
+1964,Guangdong–HK–Macao,Solar PV,1.0485671295232812
+1964,Guangdong–HK–Macao,Inflow-based hydro,-25.609472405773527
+1965,Beijing–Tianjin–Hebei,Wind,4.420668942769601
+1965,Beijing–Tianjin–Hebei,Solar PV,3.657599062254624
+1965,Beijing–Tianjin–Hebei,Inflow-based hydro,2.531839338427
+1965,Inner Mongolia,Wind,1.5891159086959483
+1965,Inner Mongolia,Solar PV,2.2040943564244353
+1965,Inner Mongolia,Inflow-based hydro,42.31204032078706
+1965,Gansu,Wind,2.383656905638931
+1965,Gansu,Solar PV,2.05710231460674
+1965,Gansu,Inflow-based hydro,41.813633392503476
+1965,Ningxia,Wind,1.905240606155023
+1965,Ningxia,Solar PV,1.7939722356340004
+1965,Ningxia,Inflow-based hydro,41.813633392503526
+1965,Chengdu–Chongqing,Wind,-5.966982416467259
+1965,Chengdu–Chongqing,Solar PV,-0.8066868977605002
+1965,Chengdu–Chongqing,Inflow-based hydro,40.74044485871984
+1965,Guizhou,Wind,0.3134095211521526
+1965,Guizhou,Solar PV,-4.156923289607972
+1965,Guizhou,Inflow-based hydro,95.38930247439656
+1965,Yangtze River Delta,Wind,6.5043852668320135
+1965,Yangtze River Delta,Solar PV,0.40787451631949523
+1965,Yangtze River Delta,Inflow-based hydro,-27.746952907009682
+1965,Guangdong–HK–Macao,Wind,-7.614080958896674
+1965,Guangdong–HK–Macao,Solar PV,-1.662611472765152
+1965,Guangdong–HK–Macao,Inflow-based hydro,3.1936184531101253
+1966,Beijing–Tianjin–Hebei,Wind,8.001775784947007
+1966,Beijing–Tianjin–Hebei,Solar PV,-1.3086197549146972
+1966,Beijing–Tianjin–Hebei,Inflow-based hydro,101.8141426936611
+1966,Inner Mongolia,Wind,7.425332100349058
+1966,Inner Mongolia,Solar PV,0.6434534686349247
+1966,Inner Mongolia,Inflow-based hydro,54.770767769808785
+1966,Gansu,Wind,8.540573477979985
+1966,Gansu,Solar PV,-0.2796116534238835
+1966,Gansu,Inflow-based hydro,56.869754436763166
+1966,Ningxia,Wind,3.484316922305819
+1966,Ningxia,Solar PV,-0.7812493885542504
+1966,Ningxia,Inflow-based hydro,56.86975443676321
+1966,Chengdu–Chongqing,Wind,1.6841516744350526
+1966,Chengdu–Chongqing,Solar PV,0.03826221381004746
+1966,Chengdu–Chongqing,Inflow-based hydro,40.34299203618252
+1966,Guizhou,Wind,15.620601699704428
+1966,Guizhou,Solar PV,-2.8769348886405033
+1966,Guizhou,Inflow-based hydro,17.401131447917685
+1966,Yangtze River Delta,Wind,11.59039325665252
+1966,Yangtze River Delta,Solar PV,4.556078108425066
+1966,Yangtze River Delta,Inflow-based hydro,-8.465779127430007
+1966,Guangdong–HK–Macao,Wind,-9.1297146667363
+1966,Guangdong–HK–Macao,Solar PV,2.4929225789911413
+1966,Guangdong–HK–Macao,Inflow-based hydro,26.14719885103569
+1967,Beijing–Tianjin–Hebei,Wind,-6.961121220379596
+1967,Beijing–Tianjin–Hebei,Solar PV,-4.602759934053546
+1967,Beijing–Tianjin–Hebei,Inflow-based hydro,284.4393260686468
+1967,Inner Mongolia,Wind,-1.1946841456379698
+1967,Inner Mongolia,Solar PV,-1.0216141084116837
+1967,Inner Mongolia,Inflow-based hydro,73.07046081435496
+1967,Gansu,Wind,-5.71796303219998
+1967,Gansu,Solar PV,0.06481007589023147
+1967,Gansu,Inflow-based hydro,69.0577102044994
+1967,Ningxia,Wind,1.9710780685558538
+1967,Ningxia,Solar PV,-3.1239777403874514
+1967,Ningxia,Inflow-based hydro,69.0577102044994
+1967,Chengdu–Chongqing,Wind,-1.5059198906714366
+1967,Chengdu–Chongqing,Solar PV,1.952970888888239
+1967,Chengdu–Chongqing,Inflow-based hydro,-4.715790804271903
+1967,Guizhou,Wind,10.70569211413186
+1967,Guizhou,Solar PV,1.071333892172932
+1967,Guizhou,Inflow-based hydro,30.920516127377073
+1967,Yangtze River Delta,Wind,0.4509708596380557
+1967,Yangtze River Delta,Solar PV,3.032417165279888
+1967,Yangtze River Delta,Inflow-based hydro,17.28495894055635
+1967,Guangdong–HK–Macao,Wind,22.028591248985528
+1967,Guangdong–HK–Macao,Solar PV,3.4187798593862118
+1967,Guangdong–HK–Macao,Inflow-based hydro,-43.28341725743664
+1968,Beijing–Tianjin–Hebei,Wind,2.944160410723007
+1968,Beijing–Tianjin–Hebei,Solar PV,1.8289214109577845
+1968,Beijing–Tianjin–Hebei,Inflow-based hydro,72.91246094117932
+1968,Inner Mongolia,Wind,-1.9350536832018816
+1968,Inner Mongolia,Solar PV,-0.6168440851021528
+1968,Inner Mongolia,Inflow-based hydro,32.988613104980715
+1968,Gansu,Wind,-1.5354943123121911
+1968,Gansu,Solar PV,1.9042753345546615
+1968,Gansu,Inflow-based hydro,29.42559973951091
+1968,Ningxia,Wind,-3.2758197604550676
+1968,Ningxia,Solar PV,-0.22988843827225214
+1968,Ningxia,Inflow-based hydro,29.42559973951091
+1968,Chengdu–Chongqing,Wind,-4.577756508008823
+1968,Chengdu–Chongqing,Solar PV,1.422970241477084
+1968,Chengdu–Chongqing,Inflow-based hydro,26.854539821079438
+1968,Guizhou,Wind,-12.750545877341324
+1968,Guizhou,Solar PV,-6.101635554914409
+1968,Guizhou,Inflow-based hydro,80.89748169762414
+1968,Yangtze River Delta,Wind,-1.0152516607990547
+1968,Yangtze River Delta,Solar PV,3.5664207111237856
+1968,Yangtze River Delta,Inflow-based hydro,-20.87244351399834
+1968,Guangdong–HK–Macao,Wind,-6.577855147371848
+1968,Guangdong–HK–Macao,Solar PV,-2.6070124867055178
+1968,Guangdong–HK–Macao,Inflow-based hydro,28.513712554833106
+1969,Beijing–Tianjin–Hebei,Wind,6.433535600644369
+1969,Beijing–Tianjin–Hebei,Solar PV,-3.1004156999877908
+1969,Beijing–Tianjin–Hebei,Inflow-based hydro,125.40487064194332
+1969,Inner Mongolia,Wind,6.182735843676057
+1969,Inner Mongolia,Solar PV,-0.4819257461091908
+1969,Inner Mongolia,Inflow-based hydro,5.282502550160162
+1969,Gansu,Wind,7.226912268698138
+1969,Gansu,Solar PV,1.94200028646776
+1969,Gansu,Inflow-based hydro,3.768444162348339
+1969,Ningxia,Wind,11.732749155227662
+1969,Ningxia,Solar PV,1.3825040766676233
+1969,Ningxia,Inflow-based hydro,3.7684441623483167
+1969,Chengdu–Chongqing,Wind,15.759941314581294
+1969,Chengdu–Chongqing,Solar PV,4.3354967581765935
+1969,Chengdu–Chongqing,Inflow-based hydro,-26.947270114653378
+1969,Guizhou,Wind,16.505354545021223
+1969,Guizhou,Solar PV,6.518416233007152
+1969,Guizhou,Inflow-based hydro,9.052418739674462
+1969,Yangtze River Delta,Wind,20.18426617099527
+1969,Yangtze River Delta,Solar PV,2.7223328205801645
+1969,Yangtze River Delta,Inflow-based hydro,76.18463681303179
+1969,Guangdong–HK–Macao,Wind,20.306972324857988
+1969,Guangdong–HK–Macao,Solar PV,2.446423047443269
+1969,Guangdong–HK–Macao,Inflow-based hydro,2.50522295105986
+1970,Beijing–Tianjin–Hebei,Wind,-5.077876802034065
+1970,Beijing–Tianjin–Hebei,Solar PV,-2.013394647417366
+1970,Beijing–Tianjin–Hebei,Inflow-based hydro,121.32156033230123
+1970,Inner Mongolia,Wind,2.593235939869376
+1970,Inner Mongolia,Solar PV,0.23787338624814414
+1970,Inner Mongolia,Inflow-based hydro,10.680012985119047
+1970,Gansu,Wind,4.815898512881467
+1970,Gansu,Solar PV,2.2672165132191058
+1970,Gansu,Inflow-based hydro,8.03365862453691
+1970,Ningxia,Wind,1.6372507610911136
+1970,Ningxia,Solar PV,0.7605673964827586
+1970,Ningxia,Inflow-based hydro,8.033658624536933
+1970,Chengdu–Chongqing,Wind,0.20975374231650967
+1970,Chengdu–Chongqing,Solar PV,4.517560723882519
+1970,Chengdu–Chongqing,Inflow-based hydro,-15.632171394836059
+1970,Guizhou,Wind,4.4214925900020186
+1970,Guizhou,Solar PV,-0.6647114586486813
+1970,Guizhou,Inflow-based hydro,-0.1367874788820167
+1970,Yangtze River Delta,Wind,3.677149907557853
+1970,Yangtze River Delta,Solar PV,-5.327302411531976
+1970,Yangtze River Delta,Inflow-based hydro,50.67937953105704
+1970,Guangdong–HK–Macao,Wind,18.014371872243483
+1970,Guangdong–HK–Macao,Solar PV,-3.014616717455665
+1970,Guangdong–HK–Macao,Inflow-based hydro,20.131086653532336
+1971,Beijing–Tianjin–Hebei,Wind,-0.34727381789299017
+1971,Beijing–Tianjin–Hebei,Solar PV,-1.7657499563038193
+1971,Beijing–Tianjin–Hebei,Inflow-based hydro,59.54854107264751
+1971,Inner Mongolia,Wind,-2.1382218537607134
+1971,Inner Mongolia,Solar PV,-1.4705585652786235
+1971,Inner Mongolia,Inflow-based hydro,1.417896385280537
+1971,Gansu,Wind,0.14499897127060457
+1971,Gansu,Solar PV,-1.0242134287486993
+1971,Gansu,Inflow-based hydro,1.9725764978312021
+1971,Ningxia,Wind,-1.2001544303147704
+1971,Ningxia,Solar PV,-2.180675766689333
+1971,Ningxia,Inflow-based hydro,1.9725764978312021
+1971,Chengdu–Chongqing,Wind,-2.559304680324981
+1971,Chengdu–Chongqing,Solar PV,4.459750390778638
+1971,Chengdu–Chongqing,Inflow-based hydro,-1.558313042127435
+1971,Guizhou,Wind,1.0391585757153932
+1971,Guizhou,Solar PV,4.748765887099449
+1971,Guizhou,Inflow-based hydro,28.638550141792262
+1971,Yangtze River Delta,Wind,7.122032961358005
+1971,Yangtze River Delta,Solar PV,2.8054398781147905
+1971,Yangtze River Delta,Inflow-based hydro,-0.2627931820668894
+1971,Guangdong–HK–Macao,Wind,20.368974612318457
+1971,Guangdong–HK–Macao,Solar PV,5.010818236708703
+1971,Guangdong–HK–Macao,Inflow-based hydro,-25.0467016485711
+1972,Beijing–Tianjin–Hebei,Wind,9.628477624968923
+1972,Beijing–Tianjin–Hebei,Solar PV,-1.1488500901324472
+1972,Beijing–Tianjin–Hebei,Inflow-based hydro,-3.8271253213804424
+1972,Inner Mongolia,Wind,7.375060649168685
+1972,Inner Mongolia,Solar PV,-1.0208888328281596
+1972,Inner Mongolia,Inflow-based hydro,7.103243972324402
+1972,Gansu,Wind,5.838951320054964
+1972,Gansu,Solar PV,2.498681786550838
+1972,Gansu,Inflow-based hydro,5.417441613303864
+1972,Ningxia,Wind,9.420535114235463
+1972,Ningxia,Solar PV,3.4461746380726854
+1972,Ningxia,Inflow-based hydro,5.417441613303864
+1972,Chengdu–Chongqing,Wind,2.1126993580577347
+1972,Chengdu–Chongqing,Solar PV,4.7397297968556185
+1972,Chengdu–Chongqing,Inflow-based hydro,-15.812606126490003
+1972,Guizhou,Wind,-0.8234374578325765
+1972,Guizhou,Solar PV,1.7185760523807936
+1972,Guizhou,Inflow-based hydro,-16.788985207877026
+1972,Yangtze River Delta,Wind,12.154536325321374
+1972,Yangtze River Delta,Solar PV,-1.7716730610029985
+1972,Yangtze River Delta,Inflow-based hydro,10.651609871722801
+1972,Guangdong–HK–Macao,Wind,2.184540282811387
+1972,Guangdong–HK–Macao,Solar PV,-6.83012790936306
+1972,Guangdong–HK–Macao,Inflow-based hydro,33.146647929344184
+1973,Beijing–Tianjin–Hebei,Wind,4.013890757963412
+1973,Beijing–Tianjin–Hebei,Solar PV,-3.2700401466448814
+1973,Beijing–Tianjin–Hebei,Inflow-based hydro,120.73985612163835
+1973,Inner Mongolia,Wind,3.294545576664243
+1973,Inner Mongolia,Solar PV,-0.3459696673115298
+1973,Inner Mongolia,Inflow-based hydro,1.242544648522692
+1973,Gansu,Wind,-1.1194143541761736
+1973,Gansu,Solar PV,2.16403417198916
+1973,Gansu,Inflow-based hydro,-2.6881473653230237
+1973,Ningxia,Wind,0.40380468305092343
+1973,Ningxia,Solar PV,2.084007264786214
+1973,Ningxia,Inflow-based hydro,-2.6881473653230237
+1973,Chengdu–Chongqing,Wind,0.5793194082943431
+1973,Chengdu–Chongqing,Solar PV,3.2686414002091713
+1973,Chengdu–Chongqing,Inflow-based hydro,-29.0643181112929
+1973,Guizhou,Wind,-2.3217620402859795
+1973,Guizhou,Solar PV,2.463480297017928
+1973,Guizhou,Inflow-based hydro,-1.109735060561745
+1973,Yangtze River Delta,Wind,3.5613497894686708
+1973,Yangtze River Delta,Solar PV,-2.013378094774121
+1973,Yangtze River Delta,Inflow-based hydro,38.242079142394324
+1973,Guangdong–HK–Macao,Wind,24.97235493233716
+1973,Guangdong–HK–Macao,Solar PV,-7.499302330078994
+1973,Guangdong–HK–Macao,Inflow-based hydro,161.98336988740735
+1974,Beijing–Tianjin–Hebei,Wind,6.321801852354669
+1974,Beijing–Tianjin–Hebei,Solar PV,0.7206889921765658
+1974,Beijing–Tianjin–Hebei,Inflow-based hydro,47.69078756608569
+1974,Inner Mongolia,Wind,0.3593576775042129
+1974,Inner Mongolia,Solar PV,0.7301576133696086
+1974,Inner Mongolia,Inflow-based hydro,3.1999139253656717
+1974,Gansu,Wind,1.7377113896742902
+1974,Gansu,Solar PV,2.083432712498645
+1974,Gansu,Inflow-based hydro,3.7738580366522667
+1974,Ningxia,Wind,-0.9253413335772676
+1974,Ningxia,Solar PV,3.719363295932565
+1974,Ningxia,Inflow-based hydro,3.773858036652289
+1974,Chengdu–Chongqing,Wind,3.8205631395008988
+1974,Chengdu–Chongqing,Solar PV,1.830710885825737
+1974,Chengdu–Chongqing,Inflow-based hydro,7.529050868928189
+1974,Guizhou,Wind,9.21804055150195
+1974,Guizhou,Solar PV,3.3544507067799767
+1974,Guizhou,Inflow-based hydro,23.328275605394232
+1974,Yangtze River Delta,Wind,6.342243084667731
+1974,Yangtze River Delta,Solar PV,1.230322535851247
+1974,Yangtze River Delta,Inflow-based hydro,-11.75914935256136
+1974,Guangdong–HK–Macao,Wind,22.123489965095857
+1974,Guangdong–HK–Macao,Solar PV,0.9549542066070282
+1974,Guangdong–HK–Macao,Inflow-based hydro,-15.38456152276364
+1975,Beijing–Tianjin–Hebei,Wind,-2.5071416524408585
+1975,Beijing–Tianjin–Hebei,Solar PV,-1.3941384048645977
+1975,Beijing–Tianjin–Hebei,Inflow-based hydro,-7.057078065966227
+1975,Inner Mongolia,Wind,-1.525322419207642
+1975,Inner Mongolia,Solar PV,-1.2156114215872704
+1975,Inner Mongolia,Inflow-based hydro,32.89353401224411
+1975,Gansu,Wind,-3.432624962289188
+1975,Gansu,Solar PV,-0.18010048251637656
+1975,Gansu,Inflow-based hydro,35.23634590014624
+1975,Ningxia,Wind,3.333805929950584
+1975,Ningxia,Solar PV,-2.120770954509643
+1975,Ningxia,Inflow-based hydro,35.236345900146304
+1975,Chengdu–Chongqing,Wind,1.8171045789315166
+1975,Chengdu–Chongqing,Solar PV,0.9319535745870855
+1975,Chengdu–Chongqing,Inflow-based hydro,-21.026306133653293
+1975,Guizhou,Wind,8.992911766408639
+1975,Guizhou,Solar PV,0.3955923833620201
+1975,Guizhou,Inflow-based hydro,-5.0771814109777935
+1975,Yangtze River Delta,Wind,2.9955548103835383
+1975,Yangtze River Delta,Solar PV,-6.197482936073973
+1975,Yangtze River Delta,Inflow-based hydro,94.68708007783981
+1975,Guangdong–HK–Macao,Wind,15.51354340696669
+1975,Guangdong–HK–Macao,Solar PV,-7.46913774023249
+1975,Guangdong–HK–Macao,Inflow-based hydro,102.63638964300603
+1976,Beijing–Tianjin–Hebei,Wind,5.947405748700896
+1976,Beijing–Tianjin–Hebei,Solar PV,-4.400387180339793
+1976,Beijing–Tianjin–Hebei,Inflow-based hydro,86.55218663092978
+1976,Inner Mongolia,Wind,2.986497698788515
+1976,Inner Mongolia,Solar PV,0.676519271084608
+1976,Inner Mongolia,Inflow-based hydro,49.54840164421277
+1976,Gansu,Wind,3.5625438081594796
+1976,Gansu,Solar PV,2.7496911166441373
+1976,Gansu,Inflow-based hydro,45.334193889304466
+1976,Ningxia,Wind,6.611467853566166
+1976,Ningxia,Solar PV,3.2434112164124507
+1976,Ningxia,Inflow-based hydro,45.334193889304466
+1976,Chengdu–Chongqing,Wind,-2.911649236692293
+1976,Chengdu–Chongqing,Solar PV,2.088985584376979
+1976,Chengdu–Chongqing,Inflow-based hydro,-0.5789873176955562
+1976,Guizhou,Wind,0.10066930578880307
+1976,Guizhou,Solar PV,-5.971593590614532
+1976,Guizhou,Inflow-based hydro,30.859838036602728
+1976,Yangtze River Delta,Wind,0.48361513183876603
+1976,Yangtze River Delta,Solar PV,1.3648234951092686
+1976,Yangtze River Delta,Inflow-based hydro,-15.632639771195379
+1976,Guangdong–HK–Macao,Wind,10.248473060375884
+1976,Guangdong–HK–Macao,Solar PV,-4.139482185117771
+1976,Guangdong–HK–Macao,Inflow-based hydro,27.561512483264437
+1977,Beijing–Tianjin–Hebei,Wind,-0.3449409139691717
+1977,Beijing–Tianjin–Hebei,Solar PV,-0.8376014963853207
+1977,Beijing–Tianjin–Hebei,Inflow-based hydro,83.19038024839335
+1977,Inner Mongolia,Wind,4.2430842316153905
+1977,Inner Mongolia,Solar PV,1.11699430652894
+1977,Inner Mongolia,Inflow-based hydro,5.5106094017700835
+1977,Gansu,Wind,1.3777697462054705
+1977,Gansu,Solar PV,3.585059590353201
+1977,Gansu,Inflow-based hydro,3.3689138992253564
+1977,Ningxia,Wind,-1.3695257396756144
+1977,Ningxia,Solar PV,3.055285831403265
+1977,Ningxia,Inflow-based hydro,3.3689138992253342
+1977,Chengdu–Chongqing,Wind,-9.799155788273906
+1977,Chengdu–Chongqing,Solar PV,6.865671868993739
+1977,Chengdu–Chongqing,Inflow-based hydro,1.5562617627711939
+1977,Guizhou,Wind,-4.402374424870137
+1977,Guizhou,Solar PV,2.0036518886437316
+1977,Guizhou,Inflow-based hydro,38.087530985262234
+1977,Yangtze River Delta,Wind,0.9534816556111991
+1977,Yangtze River Delta,Solar PV,-2.83613772219804
+1977,Yangtze River Delta,Inflow-based hydro,65.8912019555369
+1977,Guangdong–HK–Macao,Wind,8.26487244289451
+1977,Guangdong–HK–Macao,Solar PV,8.315328152832869
+1977,Guangdong–HK–Macao,Inflow-based hydro,-49.94334570848225
+1978,Beijing–Tianjin–Hebei,Wind,5.85718165975444
+1978,Beijing–Tianjin–Hebei,Solar PV,0.8313694760046841
+1978,Beijing–Tianjin–Hebei,Inflow-based hydro,69.08424538365306
+1978,Inner Mongolia,Wind,3.614641991074574
+1978,Inner Mongolia,Solar PV,1.9002838335290484
+1978,Inner Mongolia,Inflow-based hydro,18.762112049619727
+1978,Gansu,Wind,-2.0251895826315147
+1978,Gansu,Solar PV,3.2474026403848555
+1978,Gansu,Inflow-based hydro,14.336109313959033
+1978,Ningxia,Wind,-3.200721374548854
+1978,Ningxia,Solar PV,2.7771933199109755
+1978,Ningxia,Inflow-based hydro,14.336109313959033
+1978,Chengdu–Chongqing,Wind,-5.757056681548289
+1978,Chengdu–Chongqing,Solar PV,7.462616357373131
+1978,Chengdu–Chongqing,Inflow-based hydro,3.3910444957000907
+1978,Guizhou,Wind,-0.10305983366520888
+1978,Guizhou,Solar PV,8.783475196285927
+1978,Guizhou,Inflow-based hydro,0.4946299875234761
+1978,Yangtze River Delta,Wind,5.708342074976525
+1978,Yangtze River Delta,Solar PV,4.328942415438419
+1978,Yangtze River Delta,Inflow-based hydro,-38.255232548421816
+1978,Guangdong–HK–Macao,Wind,9.1552466301704
+1978,Guangdong–HK–Macao,Solar PV,-4.293302759160234
+1978,Guangdong–HK–Macao,Inflow-based hydro,39.649413401792955
+1979,Beijing–Tianjin–Hebei,Wind,9.636160958937046
+1979,Beijing–Tianjin–Hebei,Solar PV,0.07899202400591943
+1979,Beijing–Tianjin–Hebei,Inflow-based hydro,53.50403606104726
+1979,Inner Mongolia,Wind,7.473542648936093
+1979,Inner Mongolia,Solar PV,0.34138521881719175
+1979,Inner Mongolia,Inflow-based hydro,39.786469399573285
+1979,Gansu,Wind,4.1787351807666795
+1979,Gansu,Solar PV,1.6909956008079208
+1979,Gansu,Inflow-based hydro,35.69049302402583
+1979,Ningxia,Wind,5.717725844759602
+1979,Ningxia,Solar PV,2.6317704489654092
+1979,Ningxia,Inflow-based hydro,35.69049302402583
+1979,Chengdu–Chongqing,Wind,0.3659122378478097
+1979,Chengdu–Chongqing,Solar PV,2.8924060381910754
+1979,Chengdu–Chongqing,Inflow-based hydro,2.9899630734647964
+1979,Guizhou,Wind,-2.357830946564754
+1979,Guizhou,Solar PV,0.8494572433173531
+1979,Guizhou,Inflow-based hydro,56.475351534941744
+1979,Yangtze River Delta,Wind,14.22241233507544
+1979,Yangtze River Delta,Solar PV,6.749547169168713
+1979,Yangtze River Delta,Inflow-based hydro,-4.897601345051439
+1979,Guangdong–HK–Macao,Wind,2.2335860040773703
+1979,Guangdong–HK–Macao,Solar PV,0.8239338388388084
+1979,Guangdong–HK–Macao,Inflow-based hydro,37.08480726481462
+1980,Beijing–Tianjin–Hebei,Wind,7.8578112769082775
+1980,Beijing–Tianjin–Hebei,Solar PV,1.5911192213493797
+1980,Beijing–Tianjin–Hebei,Inflow-based hydro,2.2919190329803607
+1980,Inner Mongolia,Wind,2.3911150968549233
+1980,Inner Mongolia,Solar PV,1.1616986860297995
+1980,Inner Mongolia,Inflow-based hydro,41.70713633250915
+1980,Gansu,Wind,2.3700930892840866
+1980,Gansu,Solar PV,3.110526651962986
+1980,Gansu,Inflow-based hydro,43.00007891338915
+1980,Ningxia,Wind,1.419954189531758
+1980,Ningxia,Solar PV,3.183523826197465
+1980,Ningxia,Inflow-based hydro,43.00007891338915
+1980,Chengdu–Chongqing,Wind,5.3473880064316415
+1980,Chengdu–Chongqing,Solar PV,0.6807575950312783
+1980,Chengdu–Chongqing,Inflow-based hydro,15.421924927266662
+1980,Guizhou,Wind,2.9015844295621873
+1980,Guizhou,Solar PV,-2.858172373693102
+1980,Guizhou,Inflow-based hydro,43.605100726413795
+1980,Yangtze River Delta,Wind,-1.8834343629820505
+1980,Yangtze River Delta,Solar PV,-1.2508332878035766
+1980,Yangtze River Delta,Inflow-based hydro,119.70556532653936
+1980,Guangdong–HK–Macao,Wind,7.552522094208847
+1980,Guangdong–HK–Macao,Solar PV,0.7173144382079721
+1980,Guangdong–HK–Macao,Inflow-based hydro,48.538758521769275
+1981,Beijing–Tianjin–Hebei,Wind,10.328260077921358
+1981,Beijing–Tianjin–Hebei,Solar PV,2.224054081349669
+1981,Beijing–Tianjin–Hebei,Inflow-based hydro,-18.371832453876202
+1981,Inner Mongolia,Wind,2.2966221322835434
+1981,Inner Mongolia,Solar PV,0.27549384643368313
+1981,Inner Mongolia,Inflow-based hydro,12.792989723286885
+1981,Gansu,Wind,0.25148339438103573
+1981,Gansu,Solar PV,-0.26394767699322585
+1981,Gansu,Inflow-based hydro,13.619773937435342
+1981,Ningxia,Wind,3.5435896937972666
+1981,Ningxia,Solar PV,0.16387511580240322
+1981,Ningxia,Inflow-based hydro,13.619773937435342
+1981,Chengdu–Chongqing,Wind,7.01659944207873
+1981,Chengdu–Chongqing,Solar PV,-0.15897234192341347
+1981,Chengdu–Chongqing,Inflow-based hydro,3.313158126839766
+1981,Guizhou,Wind,2.7184744325599475
+1981,Guizhou,Solar PV,-1.626076131161458
+1981,Guizhou,Inflow-based hydro,-6.346359070023211
+1981,Yangtze River Delta,Wind,2.971650098163514
+1981,Yangtze River Delta,Solar PV,-1.2230590425819532
+1981,Yangtze River Delta,Inflow-based hydro,28.690716335626853
+1981,Guangdong–HK–Macao,Wind,10.574616039440388
+1981,Guangdong–HK–Macao,Solar PV,-3.5683256502496374
+1981,Guangdong–HK–Macao,Inflow-based hydro,38.62494107224601
+1982,Beijing–Tianjin–Hebei,Wind,-4.210871406803218
+1982,Beijing–Tianjin–Hebei,Solar PV,-0.4026750418179792
+1982,Beijing–Tianjin–Hebei,Inflow-based hydro,57.735194695669676
+1982,Inner Mongolia,Wind,-0.6769752849142052
+1982,Inner Mongolia,Solar PV,-0.42989985990672386
+1982,Inner Mongolia,Inflow-based hydro,19.83207177329598
+1982,Gansu,Wind,-2.9394799685264594
+1982,Gansu,Solar PV,0.9563454846177821
+1982,Gansu,Inflow-based hydro,20.13511103412231
+1982,Ningxia,Wind,1.451083724271962
+1982,Ningxia,Solar PV,1.7599708841337325
+1982,Ningxia,Inflow-based hydro,20.13511103412231
+1982,Chengdu–Chongqing,Wind,-0.10301700400306979
+1982,Chengdu–Chongqing,Solar PV,-1.2820773483697812
+1982,Chengdu–Chongqing,Inflow-based hydro,-4.7915522901171625
+1982,Guizhou,Wind,-4.935292256464907
+1982,Guizhou,Solar PV,-5.79700574442742
+1982,Guizhou,Inflow-based hydro,57.32704465394705
+1982,Yangtze River Delta,Wind,-0.14243661858799328
+1982,Yangtze River Delta,Solar PV,-4.210142844154008
+1982,Yangtze River Delta,Inflow-based hydro,38.78239871779161
+1982,Guangdong–HK–Macao,Wind,-6.175300474471124
+1982,Guangdong–HK–Macao,Solar PV,-6.791397641035147
+1982,Guangdong–HK–Macao,Inflow-based hydro,48.984614389667634
+1983,Beijing–Tianjin–Hebei,Wind,1.6805040214418865
+1983,Beijing–Tianjin–Hebei,Solar PV,-0.5830296561528225
+1983,Beijing–Tianjin–Hebei,Inflow-based hydro,15.807942223362659
+1983,Inner Mongolia,Wind,-1.8783966883137437
+1983,Inner Mongolia,Solar PV,-2.1912178084942946
+1983,Inner Mongolia,Inflow-based hydro,36.742424915160555
+1983,Gansu,Wind,-4.761791771951806
+1983,Gansu,Solar PV,0.914871736042211
+1983,Gansu,Inflow-based hydro,39.3160614725895
+1983,Ningxia,Wind,-3.391552649290308
+1983,Ningxia,Solar PV,0.14221937447012056
+1983,Ningxia,Inflow-based hydro,39.31606147258948
+1983,Chengdu–Chongqing,Wind,-5.373707132083361
+1983,Chengdu–Chongqing,Solar PV,1.646368731200143
+1983,Chengdu–Chongqing,Inflow-based hydro,4.9631033462329555
+1983,Guizhou,Wind,-2.700443467329583
+1983,Guizhou,Solar PV,-2.176692632788557
+1983,Guizhou,Inflow-based hydro,83.62133092617765
+1983,Yangtze River Delta,Wind,-3.9059652507455245
+1983,Yangtze River Delta,Solar PV,-0.9052860457503753
+1983,Yangtze River Delta,Inflow-based hydro,109.66376464009211
+1983,Guangdong–HK–Macao,Wind,20.200188268774188
+1983,Guangdong–HK–Macao,Solar PV,-2.7849243874683793
+1983,Guangdong–HK–Macao,Inflow-based hydro,144.79851326727285
+1984,Beijing–Tianjin–Hebei,Wind,-0.8972586193133902
+1984,Beijing–Tianjin–Hebei,Solar PV,-1.0821372241881178
+1984,Beijing–Tianjin–Hebei,Inflow-based hydro,-24.936267323989046
+1984,Inner Mongolia,Wind,-0.7988555595043967
+1984,Inner Mongolia,Solar PV,-0.29708104067743824
+1984,Inner Mongolia,Inflow-based hydro,48.56333949232343
+1984,Gansu,Wind,-5.940248786359059
+1984,Gansu,Solar PV,0.5856943514221946
+1984,Gansu,Inflow-based hydro,47.77526703398769
+1984,Ningxia,Wind,-5.537025685128228
+1984,Ningxia,Solar PV,-0.4172872436087549
+1984,Ningxia,Inflow-based hydro,47.77526703398771
+1984,Chengdu–Chongqing,Wind,7.541427829579694
+1984,Chengdu–Chongqing,Solar PV,0.17273280750302877
+1984,Chengdu–Chongqing,Inflow-based hydro,-3.3041866297392586
+1984,Guizhou,Wind,-0.1090713155053602
+1984,Guizhou,Solar PV,-3.33272977137109
+1984,Guizhou,Inflow-based hydro,16.1042724585448
+1984,Yangtze River Delta,Wind,2.925696440880121
+1984,Yangtze River Delta,Solar PV,-2.6011811693794407
+1984,Yangtze River Delta,Inflow-based hydro,55.08899998634025
+1984,Guangdong–HK–Macao,Wind,3.5160065242053173
+1984,Guangdong–HK–Macao,Solar PV,-4.335690934223835
+1984,Guangdong–HK–Macao,Inflow-based hydro,36.7741839205598
+1985,Beijing–Tianjin–Hebei,Wind,-4.735569545240459
+1985,Beijing–Tianjin–Hebei,Solar PV,-5.171942461075984
+1985,Beijing–Tianjin–Hebei,Inflow-based hydro,18.22078177382176
+1985,Inner Mongolia,Wind,-3.423932249708417
+1985,Inner Mongolia,Solar PV,0.27521262714160777
+1985,Inner Mongolia,Inflow-based hydro,40.98084688736936
+1985,Gansu,Wind,-3.0035750613171097
+1985,Gansu,Solar PV,0.9739746025799523
+1985,Gansu,Inflow-based hydro,39.719445436412194
+1985,Ningxia,Wind,-4.6122985217132095
+1985,Ningxia,Solar PV,-0.5297024771832137
+1985,Ningxia,Inflow-based hydro,39.719445436412215
+1985,Chengdu–Chongqing,Wind,-6.6264645670496165
+1985,Chengdu–Chongqing,Solar PV,0.21528946035411778
+1985,Chengdu–Chongqing,Inflow-based hydro,15.875199059480805
+1985,Guizhou,Wind,-1.3091246804469048
+1985,Guizhou,Solar PV,-3.0011581919649033
+1985,Guizhou,Inflow-based hydro,23.466457760415295
+1985,Yangtze River Delta,Wind,1.9143436343578513
+1985,Yangtze River Delta,Solar PV,-5.377383214931708
+1985,Yangtze River Delta,Inflow-based hydro,18.345043166868848
+1985,Guangdong–HK–Macao,Wind,-2.8658109698230905
+1985,Guangdong–HK–Macao,Solar PV,-8.128136086316696
+1985,Guangdong–HK–Macao,Inflow-based hydro,60.16996511055825
+1986,Beijing–Tianjin–Hebei,Wind,-2.851023936966779
+1986,Beijing–Tianjin–Hebei,Solar PV,0.6952094472057802
+1986,Beijing–Tianjin–Hebei,Inflow-based hydro,14.811298920331307
+1986,Inner Mongolia,Wind,-5.615178147568911
+1986,Inner Mongolia,Solar PV,0.6521353174468114
+1986,Inner Mongolia,Inflow-based hydro,14.058368905261487
+1986,Gansu,Wind,0.44098467470774505
+1986,Gansu,Solar PV,1.361899192438143
+1986,Gansu,Inflow-based hydro,14.013685418661236
+1986,Ningxia,Wind,-5.195215043748014
+1986,Ningxia,Solar PV,1.121954077447218
+1986,Ningxia,Inflow-based hydro,14.013685418661236
+1986,Chengdu–Chongqing,Wind,4.2324170817779505
+1986,Chengdu–Chongqing,Solar PV,0.2132871929875213
+1986,Chengdu–Chongqing,Inflow-based hydro,0.9457709953816451
+1986,Guizhou,Wind,-8.409523050412481
+1986,Guizhou,Solar PV,-6.212222039688154
+1986,Guizhou,Inflow-based hydro,46.09097313437116
+1986,Yangtze River Delta,Wind,-8.170399614585921
+1986,Yangtze River Delta,Solar PV,1.3838773953679606
+1986,Yangtze River Delta,Inflow-based hydro,-4.957825964552942
+1986,Guangdong–HK–Macao,Wind,4.3470832453663455
+1986,Guangdong–HK–Macao,Solar PV,3.6248297726733547
+1986,Guangdong–HK–Macao,Inflow-based hydro,31.90963716606312
+1987,Beijing–Tianjin–Hebei,Wind,12.547721790713107
+1987,Beijing–Tianjin–Hebei,Solar PV,-0.04874001713556231
+1987,Beijing–Tianjin–Hebei,Inflow-based hydro,-10.00502192160717
+1987,Inner Mongolia,Wind,8.918379813759202
+1987,Inner Mongolia,Solar PV,0.3306371522908691
+1987,Inner Mongolia,Inflow-based hydro,-2.594990483444992
+1987,Gansu,Wind,6.039406111223733
+1987,Gansu,Solar PV,0.6627980849366333
+1987,Gansu,Inflow-based hydro,-2.161718189233053
+1987,Ningxia,Wind,5.361206189588108
+1987,Ningxia,Solar PV,2.1035874674435906
+1987,Ningxia,Inflow-based hydro,-2.1617181892329973
+1987,Chengdu–Chongqing,Wind,13.434274158070792
+1987,Chengdu–Chongqing,Solar PV,-1.5591125847697507
+1987,Chengdu–Chongqing,Inflow-based hydro,5.241166959379395
+1987,Guizhou,Wind,17.058817371117673
+1987,Guizhou,Solar PV,0.04697014235415242
+1987,Guizhou,Inflow-based hydro,5.379840775598987
+1987,Yangtze River Delta,Wind,11.513474030110116
+1987,Yangtze River Delta,Solar PV,-1.5285175734237488
+1987,Yangtze River Delta,Inflow-based hydro,51.26971172525763
+1987,Guangdong–HK–Macao,Wind,10.610717424634197
+1987,Guangdong–HK–Macao,Solar PV,-3.0862394686014927
+1987,Guangdong–HK–Macao,Inflow-based hydro,16.89011190417824
+1988,Beijing–Tianjin–Hebei,Wind,6.254132161637083
+1988,Beijing–Tianjin–Hebei,Solar PV,-0.32495626107356124
+1988,Beijing–Tianjin–Hebei,Inflow-based hydro,49.5251013372789
+1988,Inner Mongolia,Wind,4.024677700613033
+1988,Inner Mongolia,Solar PV,0.06798620154502277
+1988,Inner Mongolia,Inflow-based hydro,13.262382097528903
+1988,Gansu,Wind,-3.150664585364926
+1988,Gansu,Solar PV,-1.1612917429850822
+1988,Gansu,Inflow-based hydro,15.395440229674318
+1988,Ningxia,Wind,-8.382163214041949
+1988,Ningxia,Solar PV,-3.534623641329604
+1988,Ningxia,Inflow-based hydro,15.395440229674339
+1988,Chengdu–Chongqing,Wind,7.467669753810702
+1988,Chengdu–Chongqing,Solar PV,-2.4587191549638954
+1988,Chengdu–Chongqing,Inflow-based hydro,5.410947799816523
+1988,Guizhou,Wind,6.142050674512567
+1988,Guizhou,Solar PV,-2.029497255236279
+1988,Guizhou,Inflow-based hydro,-12.03603937925396
+1988,Yangtze River Delta,Wind,-0.0948516738244698
+1988,Yangtze River Delta,Solar PV,3.208607848272793
+1988,Yangtze River Delta,Inflow-based hydro,24.431264659839734
+1988,Guangdong–HK–Macao,Wind,12.109089527870198
+1988,Guangdong–HK–Macao,Solar PV,-3.153052786128885
+1988,Guangdong–HK–Macao,Inflow-based hydro,8.143209103368498
+1989,Beijing–Tianjin–Hebei,Wind,-2.1222007073237847
+1989,Beijing–Tianjin–Hebei,Solar PV,0.07659996523616819
+1989,Beijing–Tianjin–Hebei,Inflow-based hydro,-24.44530220320661
+1989,Inner Mongolia,Wind,-0.8313553572090626
+1989,Inner Mongolia,Solar PV,-0.2790351601117069
+1989,Inner Mongolia,Inflow-based hydro,56.81742223520152
+1989,Gansu,Wind,-5.966602238202112
+1989,Gansu,Solar PV,-0.9640147485261097
+1989,Gansu,Inflow-based hydro,59.35323806092878
+1989,Ningxia,Wind,-1.5741951823065148
+1989,Ningxia,Solar PV,-2.17580353745479
+1989,Ningxia,Inflow-based hydro,59.3532380609288
+1989,Chengdu–Chongqing,Wind,0.3250054215486964
+1989,Chengdu–Chongqing,Solar PV,-3.4033535287133376
+1989,Chengdu–Chongqing,Inflow-based hydro,10.411518832867417
+1989,Guizhou,Wind,6.658583802587792
+1989,Guizhou,Solar PV,-5.152632281463509
+1989,Guizhou,Inflow-based hydro,-19.472360552530567
+1989,Yangtze River Delta,Wind,-1.3483194881034
+1989,Yangtze River Delta,Solar PV,-7.908361566063493
+1989,Yangtze River Delta,Inflow-based hydro,59.827630156422
+1989,Guangdong–HK–Macao,Wind,10.841148947136436
+1989,Guangdong–HK–Macao,Solar PV,0.2307600577887925
+1989,Guangdong–HK–Macao,Inflow-based hydro,2.21918685820377
+1990,Beijing–Tianjin–Hebei,Wind,-5.07354239794382
+1990,Beijing–Tianjin–Hebei,Solar PV,-5.569631318665092
+1990,Beijing–Tianjin–Hebei,Inflow-based hydro,36.790972270544245
+1990,Inner Mongolia,Wind,0.2538859455251119
+1990,Inner Mongolia,Solar PV,-1.9849295191650018
+1990,Inner Mongolia,Inflow-based hydro,21.781333803139624
+1990,Gansu,Wind,-2.5546992957644954
+1990,Gansu,Solar PV,1.5999255083793074
+1990,Gansu,Inflow-based hydro,20.260124437745052
+1990,Ningxia,Wind,-3.1618984612201806
+1990,Ningxia,Solar PV,1.4839156736939474
+1990,Ningxia,Inflow-based hydro,20.260124437745098
+1990,Chengdu–Chongqing,Wind,-5.2739254732760195
+1990,Chengdu–Chongqing,Solar PV,1.2481861951118
+1990,Chengdu–Chongqing,Inflow-based hydro,28.651482557516506
+1990,Guizhou,Wind,3.912057513089806
+1990,Guizhou,Solar PV,0.6089513793413159
+1990,Guizhou,Inflow-based hydro,3.141512224194698
+1990,Yangtze River Delta,Wind,13.892923094450316
+1990,Yangtze River Delta,Solar PV,-4.167874730998411
+1990,Yangtze River Delta,Inflow-based hydro,18.84163443158453
+1990,Guangdong–HK–Macao,Wind,4.956765573237698
+1990,Guangdong–HK–Macao,Solar PV,-3.639615822608777
+1990,Guangdong–HK–Macao,Inflow-based hydro,44.01515850793556
+1991,Beijing–Tianjin–Hebei,Wind,-3.485711304137651
+1991,Beijing–Tianjin–Hebei,Solar PV,-2.372829373076446
+1991,Beijing–Tianjin–Hebei,Inflow-based hydro,10.466588260801956
+1991,Inner Mongolia,Wind,-2.5972782459325883
+1991,Inner Mongolia,Solar PV,-0.6449302706726612
+1991,Inner Mongolia,Inflow-based hydro,5.92770897815067
+1991,Gansu,Wind,-1.5799662057677244
+1991,Gansu,Solar PV,0.8023023547058861
+1991,Gansu,Inflow-based hydro,5.2821307044064625
+1991,Ningxia,Wind,1.6994518085336363
+1991,Ningxia,Solar PV,2.4374778436962563
+1991,Ningxia,Inflow-based hydro,5.282130704406485
+1991,Chengdu–Chongqing,Wind,-3.9045666115369415
+1991,Chengdu–Chongqing,Solar PV,-3.726364470382326
+1991,Chengdu–Chongqing,Inflow-based hydro,29.525365622155153
+1991,Guizhou,Wind,-2.6195463814321696
+1991,Guizhou,Solar PV,-8.695202856815731
+1991,Guizhou,Inflow-based hydro,27.114134450080375
+1991,Yangtze River Delta,Wind,-9.436973377896718
+1991,Yangtze River Delta,Solar PV,-4.200763495268145
+1991,Yangtze River Delta,Inflow-based hydro,140.08898056608254
+1991,Guangdong–HK–Macao,Wind,11.27478153727175
+1991,Guangdong–HK–Macao,Solar PV,1.4269251263361538
+1991,Guangdong–HK–Macao,Inflow-based hydro,-43.84820570100521
+1992,Beijing–Tianjin–Hebei,Wind,-3.5640613799511223
+1992,Beijing–Tianjin–Hebei,Solar PV,-2.2979303647199134
+1992,Beijing–Tianjin–Hebei,Inflow-based hydro,44.49687413233947
+1992,Inner Mongolia,Wind,-5.186097155648173
+1992,Inner Mongolia,Solar PV,-2.9144102289244356
+1992,Inner Mongolia,Inflow-based hydro,10.185817216436188
+1992,Gansu,Wind,-2.8019299374226203
+1992,Gansu,Solar PV,-1.1767046814799453
+1992,Gansu,Inflow-based hydro,9.238240264853715
+1992,Ningxia,Wind,-4.898352219201563
+1992,Ningxia,Solar PV,-3.1762099011504508
+1992,Ningxia,Inflow-based hydro,9.238240264853737
+1992,Chengdu–Chongqing,Wind,-4.774503805508024
+1992,Chengdu–Chongqing,Solar PV,1.6393559614700681
+1992,Chengdu–Chongqing,Inflow-based hydro,-2.9188840460662835
+1992,Guizhou,Wind,5.1793657080671185
+1992,Guizhou,Solar PV,0.8530316187113973
+1992,Guizhou,Inflow-based hydro,16.72115649836372
+1992,Yangtze River Delta,Wind,-1.2899461084226793
+1992,Yangtze River Delta,Solar PV,2.214111318852363
+1992,Yangtze River Delta,Inflow-based hydro,-23.072998741349128
+1992,Guangdong–HK–Macao,Wind,-0.06230942790168559
+1992,Guangdong–HK–Macao,Solar PV,-1.0502801841261733
+1992,Guangdong–HK–Macao,Inflow-based hydro,54.56606835041442
+1993,Beijing–Tianjin–Hebei,Wind,1.3317950911778231
+1993,Beijing–Tianjin–Hebei,Solar PV,-0.03048540833990865
+1993,Beijing–Tianjin–Hebei,Inflow-based hydro,-19.96309875324832
+1993,Inner Mongolia,Wind,-4.615477885543495
+1993,Inner Mongolia,Solar PV,-1.510879717297009
+1993,Inner Mongolia,Inflow-based hydro,12.255584015642352
+1993,Gansu,Wind,-4.525097266161926
+1993,Gansu,Solar PV,-1.020026177755673
+1993,Gansu,Inflow-based hydro,12.837816005479507
+1993,Ningxia,Wind,-7.594871461404562
+1993,Ningxia,Solar PV,-0.33671430262804947
+1993,Ningxia,Inflow-based hydro,12.837816005479485
+1993,Chengdu–Chongqing,Wind,5.5869440628973255
+1993,Chengdu–Chongqing,Solar PV,-2.14032118222387
+1993,Chengdu–Chongqing,Inflow-based hydro,3.218073729904347
+1993,Guizhou,Wind,2.349580981943289
+1993,Guizhou,Solar PV,-1.3229747459048147
+1993,Guizhou,Inflow-based hydro,11.7486707806294
+1993,Yangtze River Delta,Wind,-4.151162231665562
+1993,Yangtze River Delta,Solar PV,-3.5521412084978166
+1993,Yangtze River Delta,Inflow-based hydro,42.82451807102987
+1993,Guangdong–HK–Macao,Wind,12.336232895339494
+1993,Guangdong–HK–Macao,Solar PV,-3.3166648634741946
+1993,Guangdong–HK–Macao,Inflow-based hydro,29.34663144523386
+1994,Beijing–Tianjin–Hebei,Wind,-1.5689920873957042
+1994,Beijing–Tianjin–Hebei,Solar PV,-0.8073415818972474
+1994,Beijing–Tianjin–Hebei,Inflow-based hydro,37.50714463530676
+1994,Inner Mongolia,Wind,1.3650645419143626
+1994,Inner Mongolia,Solar PV,-0.8757874282643852
+1994,Inner Mongolia,Inflow-based hydro,1.8278467479693639
+1994,Gansu,Wind,0.2979093297525326
+1994,Gansu,Solar PV,0.2693107464365463
+1994,Gansu,Inflow-based hydro,-0.29367991347721834
+1994,Ningxia,Wind,1.565140008354593
+1994,Ningxia,Solar PV,-2.956489941910123
+1994,Ningxia,Inflow-based hydro,-0.29367991347726274
+1994,Chengdu–Chongqing,Wind,4.038689445643695
+1994,Chengdu–Chongqing,Solar PV,1.12094414229289
+1994,Chengdu–Chongqing,Inflow-based hydro,-18.080893603695568
+1994,Guizhou,Wind,-8.309866937511423
+1994,Guizhou,Solar PV,-5.990424114590831
+1994,Guizhou,Inflow-based hydro,12.748205675921142
+1994,Yangtze River Delta,Wind,7.30323042882306
+1994,Yangtze River Delta,Solar PV,-0.42310209716934777
+1994,Yangtze River Delta,Inflow-based hydro,-17.0272324819129
+1994,Guangdong–HK–Macao,Wind,-3.1967369602984075
+1994,Guangdong–HK–Macao,Solar PV,-6.434607582079566
+1994,Guangdong–HK–Macao,Inflow-based hydro,42.71815062572051
+1995,Beijing–Tianjin–Hebei,Wind,12.088433486956184
+1995,Beijing–Tianjin–Hebei,Solar PV,1.119458541716556
+1995,Beijing–Tianjin–Hebei,Inflow-based hydro,217.8485737865672
+1995,Inner Mongolia,Wind,3.042665145965806
+1995,Inner Mongolia,Solar PV,0.17882548869112558
+1995,Inner Mongolia,Inflow-based hydro,12.561008549823871
+1995,Gansu,Wind,-4.353493221050919
+1995,Gansu,Solar PV,1.8010307940781844
+1995,Gansu,Inflow-based hydro,9.250872638229568
+1995,Ningxia,Wind,-0.0005159068715454573
+1995,Ningxia,Solar PV,1.4267521403654282
+1995,Ningxia,Inflow-based hydro,9.250872638229524
+1995,Chengdu–Chongqing,Wind,1.0517045142891535
+1995,Chengdu–Chongqing,Solar PV,-2.2160364950537748
+1995,Chengdu–Chongqing,Inflow-based hydro,-5.610235211411252
+1995,Guizhou,Wind,2.1550791990801565
+1995,Guizhou,Solar PV,-6.531133107854991
+1995,Guizhou,Inflow-based hydro,38.640064251193415
+1995,Yangtze River Delta,Wind,-7.002841479157585
+1995,Yangtze River Delta,Solar PV,6.558051269694198
+1995,Yangtze River Delta,Inflow-based hydro,-15.472128067915246
+1995,Guangdong–HK–Macao,Wind,12.460603432844831
+1995,Guangdong–HK–Macao,Solar PV,-1.9242045166569244
+1995,Guangdong–HK–Macao,Inflow-based hydro,25.448440258277707
+1996,Beijing–Tianjin–Hebei,Wind,5.243202319444862
+1996,Beijing–Tianjin–Hebei,Solar PV,-0.20062669478064787
+1996,Beijing–Tianjin–Hebei,Inflow-based hydro,144.90793075366827
+1996,Inner Mongolia,Wind,6.440859682596178
+1996,Inner Mongolia,Solar PV,0.9323560703115907
+1996,Inner Mongolia,Inflow-based hydro,-12.365931756894444
+1996,Gansu,Wind,3.341150431701023
+1996,Gansu,Solar PV,0.20881610364105185
+1996,Gansu,Inflow-based hydro,-16.012481101243882
+1996,Ningxia,Wind,0.6685680171834907
+1996,Ningxia,Solar PV,-0.6594372552134242
+1996,Ningxia,Inflow-based hydro,-16.012481101243882
+1996,Chengdu–Chongqing,Wind,-0.28752797444121514
+1996,Chengdu–Chongqing,Solar PV,-2.3396034810629907
+1996,Chengdu–Chongqing,Inflow-based hydro,-3.796635854260555
+1996,Guizhou,Wind,-2.2610211864940832
+1996,Guizhou,Solar PV,-5.2961602874637475
+1996,Guizhou,Inflow-based hydro,30.732137019582684
+1996,Yangtze River Delta,Wind,7.156342798401538
+1996,Yangtze River Delta,Solar PV,-0.7938414315992071
+1996,Yangtze River Delta,Inflow-based hydro,77.46152966954965
+1996,Guangdong–HK–Macao,Wind,12.144562905067602
+1996,Guangdong–HK–Macao,Solar PV,0.13568598212607696
+1996,Guangdong–HK–Macao,Inflow-based hydro,14.161814358371316
+1997,Beijing–Tianjin–Hebei,Wind,4.756062536011507
+1997,Beijing–Tianjin–Hebei,Solar PV,3.8391095822072563
+1997,Beijing–Tianjin–Hebei,Inflow-based hydro,33.41522180187943
+1997,Inner Mongolia,Wind,0.923675558050796
+1997,Inner Mongolia,Solar PV,1.334819411806487
+1997,Inner Mongolia,Inflow-based hydro,-21.436904012203605
+1997,Gansu,Wind,-1.0204313901685302
+1997,Gansu,Solar PV,2.285878911328032
+1997,Gansu,Inflow-based hydro,-23.909664678130373
+1997,Ningxia,Wind,-0.7966059007846527
+1997,Ningxia,Solar PV,2.232775588298752
+1997,Ningxia,Inflow-based hydro,-23.909664678130348
+1997,Chengdu–Chongqing,Wind,-11.657964104306728
+1997,Chengdu–Chongqing,Solar PV,0.76942140518661
+1997,Chengdu–Chongqing,Inflow-based hydro,-5.670556834319951
+1997,Guizhou,Wind,-12.275224915708549
+1997,Guizhou,Solar PV,-8.765355403075715
+1997,Guizhou,Inflow-based hydro,58.17382615381861
+1997,Yangtze River Delta,Wind,-7.5302402575676
+1997,Yangtze River Delta,Solar PV,1.1328964264857966
+1997,Yangtze River Delta,Inflow-based hydro,-23.589490315117512
+1997,Guangdong–HK–Macao,Wind,-11.114370715578413
+1997,Guangdong–HK–Macao,Solar PV,-7.9712865565721325
+1997,Guangdong–HK–Macao,Inflow-based hydro,89.12725051940593
+1998,Beijing–Tianjin–Hebei,Wind,-1.9307708101105492
+1998,Beijing–Tianjin–Hebei,Solar PV,-3.3681090699168803
+1998,Beijing–Tianjin–Hebei,Inflow-based hydro,10.075077283730272
+1998,Inner Mongolia,Wind,-0.13165524015527064
+1998,Inner Mongolia,Solar PV,-3.2938412537946937
+1998,Inner Mongolia,Inflow-based hydro,3.8192376333174405
+1998,Gansu,Wind,0.00877109987269531
+1998,Gansu,Solar PV,-1.032010596185673
+1998,Gansu,Inflow-based hydro,2.8858604252277376
+1998,Ningxia,Wind,0.15026206271582243
+1998,Ningxia,Solar PV,-1.3186535585782533
+1998,Ningxia,Inflow-based hydro,2.8858604252277154
+1998,Chengdu–Chongqing,Wind,-5.598218079619666
+1998,Chengdu–Chongqing,Solar PV,-1.1473227126739038
+1998,Chengdu–Chongqing,Inflow-based hydro,18.368863281013258
+1998,Guizhou,Wind,9.627028692921247
+1998,Guizhou,Solar PV,3.861016076723489
+1998,Guizhou,Inflow-based hydro,0.601687874865231
+1998,Yangtze River Delta,Wind,0.5949456022178001
+1998,Yangtze River Delta,Solar PV,-3.3562067511777927
+1998,Yangtze River Delta,Inflow-based hydro,9.034055145763809
+1998,Guangdong–HK–Macao,Wind,12.691976206712518
+1998,Guangdong–HK–Macao,Solar PV,-4.497125377183209
+1998,Guangdong–HK–Macao,Inflow-based hydro,40.43930592272129
+1999,Beijing–Tianjin–Hebei,Wind,3.891989283682906
+1999,Beijing–Tianjin–Hebei,Solar PV,0.23715010812714876
+1999,Beijing–Tianjin–Hebei,Inflow-based hydro,-32.97287984613385
+1999,Inner Mongolia,Wind,2.3382014886497826
+1999,Inner Mongolia,Solar PV,1.6525306608630386
+1999,Inner Mongolia,Inflow-based hydro,13.959375059908252
+1999,Gansu,Wind,1.3515135443905812
+1999,Gansu,Solar PV,-0.69409926190096
+1999,Gansu,Inflow-based hydro,15.22383012038928
+1999,Ningxia,Wind,4.864424391965283
+1999,Ningxia,Solar PV,-0.05130543448021996
+1999,Ningxia,Inflow-based hydro,15.223830120389259
+1999,Chengdu–Chongqing,Wind,2.184056105122578
+1999,Chengdu–Chongqing,Solar PV,-4.088592995019036
+1999,Chengdu–Chongqing,Inflow-based hydro,14.872715057798501
+1999,Guizhou,Wind,-2.3621871722334764
+1999,Guizhou,Solar PV,-4.867955186705231
+1999,Guizhou,Inflow-based hydro,43.4417747548705
+1999,Yangtze River Delta,Wind,-0.32465431924630916
+1999,Yangtze River Delta,Solar PV,-3.066322098310681
+1999,Yangtze River Delta,Inflow-based hydro,81.55248333381842
+1999,Guangdong–HK–Macao,Wind,11.206324900038322
+1999,Guangdong–HK–Macao,Solar PV,0.2925620158698683
+1999,Guangdong–HK–Macao,Inflow-based hydro,8.809394209687028
+2000,Beijing–Tianjin–Hebei,Wind,-3.64962057090773
+2000,Beijing–Tianjin–Hebei,Solar PV,0.2958435929123038
+2000,Beijing–Tianjin–Hebei,Inflow-based hydro,-22.809281539164626
+2000,Inner Mongolia,Wind,-2.8466446355267405
+2000,Inner Mongolia,Solar PV,1.1298871651430842
+2000,Inner Mongolia,Inflow-based hydro,-21.58756485751454
+2000,Gansu,Wind,0.554414478655918
+2000,Gansu,Solar PV,0.6638592765145779
+2000,Gansu,Inflow-based hydro,-22.022685032050937
+2000,Ningxia,Wind,1.167012920010957
+2000,Ningxia,Solar PV,-0.4869596158095568
+2000,Ningxia,Inflow-based hydro,-22.022685032050937
+2000,Chengdu–Chongqing,Wind,-3.4181195621098115
+2000,Chengdu–Chongqing,Solar PV,-0.41129422479111444
+2000,Chengdu–Chongqing,Inflow-based hydro,18.385360383785333
+2000,Guizhou,Wind,-3.6966582029435924
+2000,Guizhou,Solar PV,-5.56868579795834
+2000,Guizhou,Inflow-based hydro,40.087000892225724
+2000,Yangtze River Delta,Wind,9.792844924173338
+2000,Yangtze River Delta,Solar PV,-3.45369727017919
+2000,Yangtze River Delta,Inflow-based hydro,-30.386231395120355
+2000,Guangdong–HK–Macao,Wind,3.7118942120781595
+2000,Guangdong–HK–Macao,Solar PV,-1.7967595336042308
+2000,Guangdong–HK–Macao,Inflow-based hydro,-3.9830542656237533
+2001,Beijing–Tianjin–Hebei,Wind,-2.6919939698954787
+2001,Beijing–Tianjin–Hebei,Solar PV,1.0023615490681204
+2001,Beijing–Tianjin–Hebei,Inflow-based hydro,-49.74013076545237
+2001,Inner Mongolia,Wind,2.4756794684848815
+2001,Inner Mongolia,Solar PV,2.096831426015666
+2001,Inner Mongolia,Inflow-based hydro,-20.245692428970795
+2001,Gansu,Wind,4.525539511342758
+2001,Gansu,Solar PV,0.005845310711172225
+2001,Gansu,Inflow-based hydro,-19.691120616440195
+2001,Ningxia,Wind,7.996369648954271
+2001,Ningxia,Solar PV,-1.0850973651014506
+2001,Ningxia,Inflow-based hydro,-19.691120616440173
+2001,Chengdu–Chongqing,Wind,4.513053030072878
+2001,Chengdu–Chongqing,Solar PV,-0.6689285445103055
+2001,Chengdu–Chongqing,Inflow-based hydro,1.9098870308632776
+2001,Guizhou,Wind,-3.5644564489935027
+2001,Guizhou,Solar PV,-1.113289542139384
+2001,Guizhou,Inflow-based hydro,15.013135127015254
+2001,Yangtze River Delta,Wind,1.666133598372821
+2001,Yangtze River Delta,Solar PV,0.12057324173282424
+2001,Yangtze River Delta,Inflow-based hydro,-37.122093240192335
+2001,Guangdong–HK–Macao,Wind,-3.7209848933227208
+2001,Guangdong–HK–Macao,Solar PV,-2.6345541308338105
+2001,Guangdong–HK–Macao,Inflow-based hydro,27.962419369551085
+2002,Beijing–Tianjin–Hebei,Wind,-0.025383424155389633
+2002,Beijing–Tianjin–Hebei,Solar PV,-1.2647726462278963
+2002,Beijing–Tianjin–Hebei,Inflow-based hydro,-15.117067438385256
+2002,Inner Mongolia,Wind,-1.9685560176996741
+2002,Inner Mongolia,Solar PV,-1.0279335535483214
+2002,Inner Mongolia,Inflow-based hydro,-27.810896487906057
+2002,Gansu,Wind,0.572994958714812
+2002,Gansu,Solar PV,0.04377778468596105
+2002,Gansu,Inflow-based hydro,-30.019554355582624
+2002,Ningxia,Wind,-4.260326053804309
+2002,Ningxia,Solar PV,-0.1432651728504264
+2002,Ningxia,Inflow-based hydro,-30.0195543555826
+2002,Chengdu–Chongqing,Wind,-3.910887549315112
+2002,Chengdu–Chongqing,Solar PV,2.6058553684298547
+2002,Chengdu–Chongqing,Inflow-based hydro,-6.436317944608739
+2002,Guizhou,Wind,-9.566932887213408
+2002,Guizhou,Solar PV,1.6958498476729256
+2002,Guizhou,Inflow-based hydro,21.263003465854545
+2002,Yangtze River Delta,Wind,0.2965167027343396
+2002,Yangtze River Delta,Solar PV,-1.9623651639234074
+2002,Yangtze River Delta,Inflow-based hydro,30.63832816107126
+2002,Guangdong–HK–Macao,Wind,-4.358711713866448
+2002,Guangdong–HK–Macao,Solar PV,-3.272486621066839
+2002,Guangdong–HK–Macao,Inflow-based hydro,-58.46797553112659
+2003,Beijing–Tianjin–Hebei,Wind,-5.089494456089327
+2003,Beijing–Tianjin–Hebei,Solar PV,-5.020295101618554
+2003,Beijing–Tianjin–Hebei,Inflow-based hydro,0.04025671335976533
+2003,Inner Mongolia,Wind,-4.070425964472024
+2003,Inner Mongolia,Solar PV,-1.6102687662506665
+2003,Inner Mongolia,Inflow-based hydro,-23.55473244198427
+2003,Gansu,Wind,0.7248187418896102
+2003,Gansu,Solar PV,-1.6408863363557291
+2003,Gansu,Inflow-based hydro,-23.179336269914785
+2003,Ningxia,Wind,0.5417999673721807
+2003,Ningxia,Solar PV,-1.8042677302812504
+2003,Ningxia,Inflow-based hydro,-23.179336269914774
+2003,Chengdu–Chongqing,Wind,9.54906297339273
+2003,Chengdu–Chongqing,Solar PV,-2.3369795016192296
+2003,Chengdu–Chongqing,Inflow-based hydro,-5.555381846200502
+2003,Guizhou,Wind,24.805870923365745
+2003,Guizhou,Solar PV,1.0701919818592254
+2003,Guizhou,Inflow-based hydro,-22.02690268284979
+2003,Yangtze River Delta,Wind,-1.4509837631981104
+2003,Yangtze River Delta,Solar PV,-1.3486178984021713
+2003,Yangtze River Delta,Inflow-based hydro,23.680027993101362
+2003,Guangdong–HK–Macao,Wind,5.771363465727397
+2003,Guangdong–HK–Macao,Solar PV,7.927726323258755
+2003,Guangdong–HK–Macao,Inflow-based hydro,-36.189982024157516
+2004,Beijing–Tianjin–Hebei,Wind,5.642043164452826
+2004,Beijing–Tianjin–Hebei,Solar PV,0.6589582198591515
+2004,Beijing–Tianjin–Hebei,Inflow-based hydro,-9.446592031173484
+2004,Inner Mongolia,Wind,3.9979185782147875
+2004,Inner Mongolia,Solar PV,0.18658061176188845
+2004,Inner Mongolia,Inflow-based hydro,-15.806296163138855
+2004,Gansu,Wind,7.584059677588284
+2004,Gansu,Solar PV,1.2575924511890824
+2004,Gansu,Inflow-based hydro,-16.48921479368356
+2004,Ningxia,Wind,4.392771526793249
+2004,Ningxia,Solar PV,2.023399095584777
+2004,Ningxia,Inflow-based hydro,-16.48921479368356
+2004,Chengdu–Chongqing,Wind,-1.9713432715068535
+2004,Chengdu–Chongqing,Solar PV,0.6998924268005746
+2004,Chengdu–Chongqing,Inflow-based hydro,3.0617465806421995
+2004,Guizhou,Wind,-2.1832601132015794
+2004,Guizhou,Solar PV,4.6336049483660435
+2004,Guizhou,Inflow-based hydro,-10.150788759596264
+2004,Yangtze River Delta,Wind,1.8253271631505141
+2004,Yangtze River Delta,Solar PV,8.312591511033073
+2004,Yangtze River Delta,Inflow-based hydro,-6.267842361796672
+2004,Guangdong–HK–Macao,Wind,-12.571806979745181
+2004,Guangdong–HK–Macao,Solar PV,11.539017525938267
+2004,Guangdong–HK–Macao,Inflow-based hydro,-60.695020626291864
+2005,Beijing–Tianjin–Hebei,Wind,6.030031925984303
+2005,Beijing–Tianjin–Hebei,Solar PV,3.402528853729403
+2005,Beijing–Tianjin–Hebei,Inflow-based hydro,-35.672957317835895
+2005,Inner Mongolia,Wind,-1.3915823860021104
+2005,Inner Mongolia,Solar PV,1.2402407188633724
+2005,Inner Mongolia,Inflow-based hydro,15.914527676199096
+2005,Gansu,Wind,-6.759961692086447
+2005,Gansu,Solar PV,-0.24906592746313239
+2005,Gansu,Inflow-based hydro,18.928755325432988
+2005,Ningxia,Wind,-4.13835514515406
+2005,Ningxia,Solar PV,0.9984579423249373
+2005,Ningxia,Inflow-based hydro,18.928755325433034
+2005,Chengdu–Chongqing,Wind,-2.030157303222102
+2005,Chengdu–Chongqing,Solar PV,-0.0822480985954388
+2005,Chengdu–Chongqing,Inflow-based hydro,4.873361066449311
+2005,Guizhou,Wind,2.4861640169979937
+2005,Guizhou,Solar PV,2.2564949971471293
+2005,Guizhou,Inflow-based hydro,-15.228112106802383
+2005,Yangtze River Delta,Wind,8.743622961299092
+2005,Yangtze River Delta,Solar PV,3.792186184766022
+2005,Yangtze River Delta,Inflow-based hydro,-35.68036821856061
+2005,Guangdong–HK–Macao,Wind,3.883425287442366
+2005,Guangdong–HK–Macao,Solar PV,-1.17768074595056
+2005,Guangdong–HK–Macao,Inflow-based hydro,15.034622168764145
+2006,Beijing–Tianjin–Hebei,Wind,-0.788108099780882
+2006,Beijing–Tianjin–Hebei,Solar PV,0.044521384057505387
+2006,Beijing–Tianjin–Hebei,Inflow-based hydro,-20.25520685163178
+2006,Inner Mongolia,Wind,1.3677347105067295
+2006,Inner Mongolia,Solar PV,1.1762250603102986
+2006,Inner Mongolia,Inflow-based hydro,-11.99970814379564
+2006,Gansu,Wind,-0.5749624231939032
+2006,Gansu,Solar PV,0.8379743620724245
+2006,Gansu,Inflow-based hydro,-12.992414590515878
+2006,Ningxia,Wind,4.312561957988614
+2006,Ningxia,Solar PV,1.9531273290168905
+2006,Ningxia,Inflow-based hydro,-12.992414590515889
+2006,Chengdu–Chongqing,Wind,-0.8928394674160178
+2006,Chengdu–Chongqing,Solar PV,5.560513170677828
+2006,Chengdu–Chongqing,Inflow-based hydro,-21.748804937855006
+2006,Guizhou,Wind,-4.687097010722862
+2006,Guizhou,Solar PV,7.146942406332468
+2006,Guizhou,Inflow-based hydro,-40.385361651944805
+2006,Yangtze River Delta,Wind,2.147901307537037
+2006,Yangtze River Delta,Solar PV,2.8496797685789277
+2006,Yangtze River Delta,Inflow-based hydro,-53.9982099322879
+2006,Guangdong–HK–Macao,Wind,-5.05297648628753
+2006,Guangdong–HK–Macao,Solar PV,1.23381344211706
+2006,Guangdong–HK–Macao,Inflow-based hydro,54.35093650305261
+2007,Beijing–Tianjin–Hebei,Wind,-9.71506752112169
+2007,Beijing–Tianjin–Hebei,Solar PV,1.1416196053183114
+2007,Beijing–Tianjin–Hebei,Inflow-based hydro,-38.656530364136124
+2007,Inner Mongolia,Wind,-5.6905131784881435
+2007,Inner Mongolia,Solar PV,0.3405650327056975
+2007,Inner Mongolia,Inflow-based hydro,-14.51978751261872
+2007,Gansu,Wind,-2.5553203569131266
+2007,Gansu,Solar PV,-1.3085849354007695
+2007,Gansu,Inflow-based hydro,-13.504502032518563
+2007,Ningxia,Wind,-5.315039185638004
+2007,Ningxia,Solar PV,-1.5668080228967596
+2007,Ningxia,Inflow-based hydro,-13.50450203251855
+2007,Chengdu–Chongqing,Wind,-2.6242360311137802
+2007,Chengdu–Chongqing,Solar PV,1.3039571427630792
+2007,Chengdu–Chongqing,Inflow-based hydro,-2.256986454643628
+2007,Guizhou,Wind,7.438554109428908
+2007,Guizhou,Solar PV,7.650533180372965
+2007,Guizhou,Inflow-based hydro,-6.299538932503578
+2007,Yangtze River Delta,Wind,-4.405715079160933
+2007,Yangtze River Delta,Solar PV,3.13158932182076
+2007,Yangtze River Delta,Inflow-based hydro,-54.615905051435995
+2007,Guangdong–HK–Macao,Wind,-1.8320038668212746
+2007,Guangdong–HK–Macao,Solar PV,8.167445575078315
+2007,Guangdong–HK–Macao,Inflow-based hydro,-35.38705377037156
+2008,Beijing–Tianjin–Hebei,Wind,0.19297457034201937
+2008,Beijing–Tianjin–Hebei,Solar PV,1.2113838961649304
+2008,Beijing–Tianjin–Hebei,Inflow-based hydro,-18.336254528239436
+2008,Inner Mongolia,Wind,3.9317104235740974
+2008,Inner Mongolia,Solar PV,0.4912127782488396
+2008,Inner Mongolia,Inflow-based hydro,-25.254661469411932
+2008,Gansu,Wind,0.2718489518138023
+2008,Gansu,Solar PV,2.463746470662742
+2008,Gansu,Inflow-based hydro,-25.434301194378193
+2008,Ningxia,Wind,2.135111032358439
+2008,Ningxia,Solar PV,3.7029349793513466
+2008,Ningxia,Inflow-based hydro,-25.43430119437823
+2008,Chengdu–Chongqing,Wind,0.6454289208713604
+2008,Chengdu–Chongqing,Solar PV,3.313607255420714
+2008,Chengdu–Chongqing,Inflow-based hydro,6.114234661930862
+2008,Guizhou,Wind,-9.932138899904174
+2008,Guizhou,Solar PV,9.587771124170708
+2008,Guizhou,Inflow-based hydro,-3.4678018018850287
+2008,Yangtze River Delta,Wind,-1.8089757195354328
+2008,Yangtze River Delta,Solar PV,4.41177253459446
+2008,Yangtze River Delta,Inflow-based hydro,-49.689400253126706
+2008,Guangdong–HK–Macao,Wind,-2.4494121943758884
+2008,Guangdong–HK–Macao,Solar PV,5.46066521380808
+2008,Guangdong–HK–Macao,Inflow-based hydro,4.669445109998294
+2009,Beijing–Tianjin–Hebei,Wind,6.85641073369323
+2009,Beijing–Tianjin–Hebei,Solar PV,1.949460890691035
+2009,Beijing–Tianjin–Hebei,Inflow-based hydro,-46.94762245812639
+2009,Inner Mongolia,Wind,6.1259479535206385
+2009,Inner Mongolia,Solar PV,0.810057785277496
+2009,Inner Mongolia,Inflow-based hydro,1.5957284614824374
+2009,Gansu,Wind,5.199623081407734
+2009,Gansu,Solar PV,-0.24347343941149013
+2009,Gansu,Inflow-based hydro,3.867878268089653
+2009,Ningxia,Wind,0.7569538173193502
+2009,Ningxia,Solar PV,0.43999699275827364
+2009,Ningxia,Inflow-based hydro,3.8678782680896306
+2009,Chengdu–Chongqing,Wind,10.637159622463187
+2009,Chengdu–Chongqing,Solar PV,-0.4300212837597739
+2009,Chengdu–Chongqing,Inflow-based hydro,-9.506091181978615
+2009,Guizhou,Wind,4.7532839708998464
+2009,Guizhou,Solar PV,5.310436861367207
+2009,Guizhou,Inflow-based hydro,-29.47732707939955
+2009,Yangtze River Delta,Wind,-2.4233944738898727
+2009,Yangtze River Delta,Solar PV,1.2646341358466984
+2009,Yangtze River Delta,Inflow-based hydro,-36.68467921029118
+2009,Guangdong–HK–Macao,Wind,-3.2119363643164367
+2009,Guangdong–HK–Macao,Solar PV,8.011381911793158
+2009,Guangdong–HK–Macao,Inflow-based hydro,-72.6743995969712
+2010,Beijing–Tianjin–Hebei,Wind,6.247037321728999
+2010,Beijing–Tianjin–Hebei,Solar PV,0.0825154135232653
+2010,Beijing–Tianjin–Hebei,Inflow-based hydro,-23.672123133389288
+2010,Inner Mongolia,Wind,8.020878998269708
+2010,Inner Mongolia,Solar PV,-0.2845390199241904
+2010,Inner Mongolia,Inflow-based hydro,-11.165310352935798
+2010,Gansu,Wind,13.219559435915151
+2010,Gansu,Solar PV,-0.5873130621132483
+2010,Gansu,Inflow-based hydro,-12.75773428353818
+2010,Ningxia,Wind,15.19634807857948
+2010,Ningxia,Solar PV,0.5693532890243658
+2010,Ningxia,Inflow-based hydro,-12.757734283538147
+2010,Chengdu–Chongqing,Wind,3.3238203148744816
+2010,Chengdu–Chongqing,Solar PV,0.09018630191570676
+2010,Chengdu–Chongqing,Inflow-based hydro,3.464064700397329
+2010,Guizhou,Wind,8.34620756198683
+2010,Guizhou,Solar PV,3.961748671745413
+2010,Guizhou,Inflow-based hydro,-22.692835506572408
+2010,Yangtze River Delta,Wind,8.023386353803218
+2010,Yangtze River Delta,Solar PV,0.9109921111563501
+2010,Yangtze River Delta,Inflow-based hydro,15.229859261610379
+2010,Guangdong–HK–Macao,Wind,7.8155214023981845
+2010,Guangdong–HK–Macao,Solar PV,-3.1520794893261983
+2010,Guangdong–HK–Macao,Inflow-based hydro,9.937191096024689
+2011,Beijing–Tianjin–Hebei,Wind,-4.697708535831846
+2011,Beijing–Tianjin–Hebei,Solar PV,1.612551677320151
+2011,Beijing–Tianjin–Hebei,Inflow-based hydro,-50.1873155569931
+2011,Inner Mongolia,Wind,-7.015271543767055
+2011,Inner Mongolia,Solar PV,1.2821027668632023
+2011,Inner Mongolia,Inflow-based hydro,-7.958053907952944
+2011,Gansu,Wind,-1.889753373596359
+2011,Gansu,Solar PV,-0.07756902608672123
+2011,Gansu,Inflow-based hydro,-5.3760586675123845
+2011,Ningxia,Wind,-2.2409802622709862
+2011,Ningxia,Solar PV,-1.080416095838277
+2011,Ningxia,Inflow-based hydro,-5.376058667512373
+2011,Chengdu–Chongqing,Wind,-0.6597872002301997
+2011,Chengdu–Chongqing,Solar PV,4.019710273299659
+2011,Chengdu–Chongqing,Inflow-based hydro,-13.404248025464039
+2011,Guizhou,Wind,12.751697728604938
+2011,Guizhou,Solar PV,8.281740342114086
+2011,Guizhou,Inflow-based hydro,-65.12665687433928
+2011,Yangtze River Delta,Wind,-6.433710447243646
+2011,Yangtze River Delta,Solar PV,3.8224719947620445
+2011,Yangtze River Delta,Inflow-based hydro,-9.461841964750551
+2011,Guangdong–HK–Macao,Wind,3.3470549222084367
+2011,Guangdong–HK–Macao,Solar PV,6.0495936695204255
+2011,Guangdong–HK–Macao,Inflow-based hydro,-66.68133233563378
+2012,Beijing–Tianjin–Hebei,Wind,-0.040382886169620935
+2012,Beijing–Tianjin–Hebei,Solar PV,1.0296963965882977
+2012,Beijing–Tianjin–Hebei,Inflow-based hydro,-14.116169138483748
+2012,Inner Mongolia,Wind,-0.8627095797867357
+2012,Inner Mongolia,Solar PV,0.6545103748527348
+2012,Inner Mongolia,Inflow-based hydro,39.46213029953904
+2012,Gansu,Wind,-1.610157530639944
+2012,Gansu,Solar PV,1.4405302955928345
+2012,Gansu,Inflow-based hydro,40.567004354579936
+2012,Ningxia,Wind,1.0279528052958398
+2012,Ningxia,Solar PV,2.6221397784733202
+2012,Ningxia,Inflow-based hydro,40.567004354579936
+2012,Chengdu–Chongqing,Wind,4.0852099245718865
+2012,Chengdu–Chongqing,Solar PV,-1.1375407116243519
+2012,Chengdu–Chongqing,Inflow-based hydro,10.681818950542565
+2012,Guizhou,Wind,-4.926488470116263
+2012,Guizhou,Solar PV,-6.091728609813396
+2012,Guizhou,Inflow-based hydro,-9.98606722154084
+2012,Yangtze River Delta,Wind,4.412039077781049
+2012,Yangtze River Delta,Solar PV,-0.39895007353355494
+2012,Yangtze River Delta,Inflow-based hydro,-33.645692541010675
+2012,Guangdong–HK–Macao,Wind,-8.004392425762209
+2012,Guangdong–HK–Macao,Solar PV,-8.121087813580473
+2012,Guangdong–HK–Macao,Inflow-based hydro,-19.898226279909604
+2013,Beijing–Tianjin–Hebei,Wind,1.4334237845574416
+2013,Beijing–Tianjin–Hebei,Solar PV,0.7222047104092244
+2013,Beijing–Tianjin–Hebei,Inflow-based hydro,-19.525551785943517
+2013,Inner Mongolia,Wind,4.973215581927537
+2013,Inner Mongolia,Solar PV,-0.22729925556449482
+2013,Inner Mongolia,Inflow-based hydro,-0.22761635027549465
+2013,Gansu,Wind,4.017234887839227
+2013,Gansu,Solar PV,1.478736752787313
+2013,Gansu,Inflow-based hydro,-0.9605462831641209
+2013,Ningxia,Wind,3.3434462645842933
+2013,Ningxia,Solar PV,1.3073269554234157
+2013,Ningxia,Inflow-based hydro,-0.9605462831640987
+2013,Chengdu–Chongqing,Wind,1.1683299086025167
+2013,Chengdu–Chongqing,Solar PV,6.635061213215354
+2013,Chengdu–Chongqing,Inflow-based hydro,-15.710671994465963
+2013,Guizhou,Wind,19.33380521457526
+2013,Guizhou,Solar PV,10.635582809668565
+2013,Guizhou,Inflow-based hydro,-51.52647952331125
+2013,Yangtze River Delta,Wind,14.146061819159716
+2013,Yangtze River Delta,Solar PV,6.415388019558543
+2013,Yangtze River Delta,Inflow-based hydro,-26.02649263555462
+2013,Guangdong–HK–Macao,Wind,1.7403225654305965
+2013,Guangdong–HK–Macao,Solar PV,0.005237543707914405
+2013,Guangdong–HK–Macao,Inflow-based hydro,27.753837080026965
+2014,Beijing–Tianjin–Hebei,Wind,-8.596723650243177
+2014,Beijing–Tianjin–Hebei,Solar PV,-0.9021673142943887
+2014,Beijing–Tianjin–Hebei,Inflow-based hydro,-41.32815574833331
+2014,Inner Mongolia,Wind,-8.574041697932556
+2014,Inner Mongolia,Solar PV,-0.09826862777528866
+2014,Inner Mongolia,Inflow-based hydro,18.222294559043096
+2014,Gansu,Wind,-4.1262481875420365
+2014,Gansu,Solar PV,0.20897759018836393
+2014,Gansu,Inflow-based hydro,21.66592173969091
+2014,Ningxia,Wind,-1.5909249294369765
+2014,Ningxia,Solar PV,-0.926237204704139
+2014,Ningxia,Inflow-based hydro,21.66592173969084
+2014,Chengdu–Chongqing,Wind,-1.126225267266756
+2014,Chengdu–Chongqing,Solar PV,-1.754028284611031
+2014,Chengdu–Chongqing,Inflow-based hydro,-2.451578403611654
+2014,Guizhou,Wind,-10.88851387853852
+2014,Guizhou,Solar PV,-2.3096054709587865
+2014,Guizhou,Inflow-based hydro,-12.130555863724613
+2014,Yangtze River Delta,Wind,1.3391847605780383
+2014,Yangtze River Delta,Solar PV,-2.1936281104836364
+2014,Yangtze River Delta,Inflow-based hydro,0.03335483817752394
+2014,Guangdong–HK–Macao,Wind,-15.476106613781493
+2014,Guangdong–HK–Macao,Solar PV,0.6507607408968497
+2014,Guangdong–HK–Macao,Inflow-based hydro,-32.38467835666376
+2015,Beijing–Tianjin–Hebei,Wind,-2.8985328609988925
+2015,Beijing–Tianjin–Hebei,Solar PV,-1.783428157581668
+2015,Beijing–Tianjin–Hebei,Inflow-based hydro,-27.605790842262444
+2015,Inner Mongolia,Wind,-2.977016966888568
+2015,Inner Mongolia,Solar PV,-0.8752700579935713
+2015,Inner Mongolia,Inflow-based hydro,2.6691054635989975
+2015,Gansu,Wind,1.8663308320068017
+2015,Gansu,Solar PV,-0.39295453114800427
+2015,Gansu,Inflow-based hydro,2.6186914801214156
+2015,Ningxia,Wind,-1.192514624985408
+2015,Ningxia,Solar PV,-0.4773895904004566
+2015,Ningxia,Inflow-based hydro,2.6186914801214156
+2015,Chengdu–Chongqing,Wind,1.504360004636851
+2015,Chengdu–Chongqing,Solar PV,-0.4262331382732909
+2015,Chengdu–Chongqing,Inflow-based hydro,-11.43385553593389
+2015,Guizhou,Wind,-2.6148415264281355
+2015,Guizhou,Solar PV,-5.008379324917889
+2015,Guizhou,Inflow-based hydro,14.61591495133443
+2015,Yangtze River Delta,Wind,-7.882075805376365
+2015,Yangtze River Delta,Solar PV,-5.141823106492849
+2015,Yangtze River Delta,Inflow-based hydro,-5.138499823057452
+2015,Guangdong–HK–Macao,Wind,-8.79945860192689
+2015,Guangdong–HK–Macao,Solar PV,-2.6282202720695924
+2015,Guangdong–HK–Macao,Inflow-based hydro,-13.977552760284517
+2016,Beijing–Tianjin–Hebei,Wind,1.6892953222121143
+2016,Beijing–Tianjin–Hebei,Solar PV,-0.5043086200555491
+2016,Beijing–Tianjin–Hebei,Inflow-based hydro,15.23228728535846
+2016,Inner Mongolia,Wind,0.11975019330663361
+2016,Inner Mongolia,Solar PV,-0.4624979467475643
+2016,Inner Mongolia,Inflow-based hydro,-20.628032095948644
+2016,Gansu,Wind,1.8117389604909162
+2016,Gansu,Solar PV,-0.5071459846672122
+2016,Gansu,Inflow-based hydro,-21.649506963871413
+2016,Ningxia,Wind,2.368833047609953
+2016,Ningxia,Solar PV,0.5607559872860435
+2016,Ningxia,Inflow-based hydro,-21.649506963871424
+2016,Chengdu–Chongqing,Wind,-5.756895206683488
+2016,Chengdu–Chongqing,Solar PV,1.2367850447084106
+2016,Chengdu–Chongqing,Inflow-based hydro,-8.191807689871954
+2016,Guizhou,Wind,2.243542211355143
+2016,Guizhou,Solar PV,3.45334166547282
+2016,Guizhou,Inflow-based hydro,-6.644047147131071
+2016,Yangtze River Delta,Wind,3.8714969120564158
+2016,Yangtze River Delta,Solar PV,-6.1912147986346255
+2016,Yangtze River Delta,Inflow-based hydro,65.11535174865446
+2016,Guangdong–HK–Macao,Wind,6.236953459139083
+2016,Guangdong–HK–Macao,Solar PV,-6.375479397587713
+2016,Guangdong–HK–Macao,Inflow-based hydro,83.07568091725386
+2017,Beijing–Tianjin–Hebei,Wind,-0.7417977362868866
+2017,Beijing–Tianjin–Hebei,Solar PV,0.34203114674962176
+2017,Beijing–Tianjin–Hebei,Inflow-based hydro,-2.730925344593227
+2017,Inner Mongolia,Wind,-0.578500765502743
+2017,Inner Mongolia,Solar PV,0.8677741424074625
+2017,Inner Mongolia,Inflow-based hydro,1.8327494175012449
+2017,Gansu,Wind,-4.319429215639281
+2017,Gansu,Solar PV,-1.1989175384067297
+2017,Gansu,Inflow-based hydro,4.60601293663121
+2017,Ningxia,Wind,-6.3640127767970345
+2017,Ningxia,Solar PV,-0.33894741303192033
+2017,Ningxia,Inflow-based hydro,4.606012936631143
+2017,Chengdu–Chongqing,Wind,-2.6245860366466256
+2017,Chengdu–Chongqing,Solar PV,-0.5633491140711766
+2017,Chengdu–Chongqing,Inflow-based hydro,-0.3210307676944524
+2017,Guizhou,Wind,-9.1961154483281
+2017,Guizhou,Solar PV,-2.1246927761669143
+2017,Guizhou,Inflow-based hydro,-6.847433856907248
+2017,Yangtze River Delta,Wind,-2.1621691360189543
+2017,Yangtze River Delta,Solar PV,0.1567320697866803
+2017,Yangtze River Delta,Inflow-based hydro,12.60720800540549
+2017,Guangdong–HK–Macao,Wind,-5.710047337130075
+2017,Guangdong–HK–Macao,Solar PV,-0.9886507844559467
+2017,Guangdong–HK–Macao,Inflow-based hydro,-24.370686923594565
+2018,Beijing–Tianjin–Hebei,Wind,1.2659882456805827
+2018,Beijing–Tianjin–Hebei,Solar PV,-0.8354153884808313
+2018,Beijing–Tianjin–Hebei,Inflow-based hydro,-16.590988101183214
+2018,Inner Mongolia,Wind,4.028671889915958
+2018,Inner Mongolia,Solar PV,-0.24540321865955672
+2018,Inner Mongolia,Inflow-based hydro,33.50419850538262
+2018,Gansu,Wind,2.1569199981686715
+2018,Gansu,Solar PV,-1.075764361325926
+2018,Gansu,Inflow-based hydro,32.41051561083401
+2018,Ningxia,Wind,1.83079100717487
+2018,Ningxia,Solar PV,-0.3594092177778174
+2018,Ningxia,Inflow-based hydro,32.41051561083403
+2018,Chengdu–Chongqing,Wind,-2.8809135378090267
+2018,Chengdu–Chongqing,Solar PV,1.0773863094136082
+2018,Chengdu–Chongqing,Inflow-based hydro,5.703724342236427
+2018,Guizhou,Wind,-5.323809024486714
+2018,Guizhou,Solar PV,1.0560689759822717
+2018,Guizhou,Inflow-based hydro,-23.42509729503344
+2018,Yangtze River Delta,Wind,6.890918422181191
+2018,Yangtze River Delta,Solar PV,-1.0832421411898663
+2018,Yangtze River Delta,Inflow-based hydro,-39.20939999826311
+2018,Guangdong–HK–Macao,Wind,-9.898719217854858
+2018,Guangdong–HK–Macao,Solar PV,0.5579674147586644
+2018,Guangdong–HK–Macao,Inflow-based hydro,-50.03731601774848
+2019,Beijing–Tianjin–Hebei,Wind,-3.593078660544846
+2019,Beijing–Tianjin–Hebei,Solar PV,0.9174610714945297
+2019,Beijing–Tianjin–Hebei,Inflow-based hydro,-24.403623739888637
+2019,Inner Mongolia,Wind,0.55815012415521
+2019,Inner Mongolia,Solar PV,0.3783219978529262
+2019,Inner Mongolia,Inflow-based hydro,35.33607245036712
+2019,Gansu,Wind,-4.1675542623771715
+2019,Gansu,Solar PV,-1.2245543129688174
+2019,Gansu,Inflow-based hydro,37.68577352283895
+2019,Ningxia,Wind,-4.514725948216968
+2019,Ningxia,Solar PV,-1.9108397661423138
+2019,Ningxia,Inflow-based hydro,37.68577352283897
+2019,Chengdu–Chongqing,Wind,0.11914443727494284
+2019,Chengdu–Chongqing,Solar PV,-1.757228499940855
+2019,Chengdu–Chongqing,Inflow-based hydro,-3.55072334232035
+2019,Guizhou,Wind,-16.112141245621558
+2019,Guizhou,Solar PV,-0.7236586258625555
+2019,Guizhou,Inflow-based hydro,-8.88977363506671
+2019,Yangtze River Delta,Wind,-12.702458963296849
+2019,Yangtze River Delta,Solar PV,-1.1191429771937544
+2019,Yangtze River Delta,Inflow-based hydro,-50.68533216736145
+2019,Guangdong–HK–Macao,Wind,-17.54975729322372
+2019,Guangdong–HK–Macao,Solar PV,0.5866867546372001
+2019,Guangdong–HK–Macao,Inflow-based hydro,40.584177916569544
+2020,Beijing–Tianjin–Hebei,Wind,-3.5912598323053047
+2020,Beijing–Tianjin–Hebei,Solar PV,-0.22114691894736804
+2020,Beijing–Tianjin–Hebei,Inflow-based hydro,16.088310631586445
+2020,Inner Mongolia,Wind,-1.204353075707254
+2020,Inner Mongolia,Solar PV,-0.6815121465573726
+2020,Inner Mongolia,Inflow-based hydro,25.487802947190442
+2020,Gansu,Wind,-7.220122858990507
+2020,Gansu,Solar PV,-1.3393090319245626
+2020,Gansu,Inflow-based hydro,27.223497379216877
+2020,Ningxia,Wind,-11.110573948228563
+2020,Ningxia,Solar PV,-1.5960503328088405
+2020,Ningxia,Inflow-based hydro,27.223497379216898
+2020,Chengdu–Chongqing,Wind,5.711807744018538
+2020,Chengdu–Chongqing,Solar PV,-4.8465832773826545
+2020,Chengdu–Chongqing,Inflow-based hydro,16.465488266683614
+2020,Guizhou,Wind,9.050119430651593
+2020,Guizhou,Solar PV,-7.045109657478332
+2020,Guizhou,Inflow-based hydro,3.4040680428533143
+2020,Yangtze River Delta,Wind,-9.204651670592146
+2020,Yangtze River Delta,Solar PV,-6.808611286612609
+2020,Yangtze River Delta,Inflow-based hydro,49.50814160483854
+2020,Guangdong–HK–Macao,Wind,8.388713900494494
+2020,Guangdong–HK–Macao,Solar PV,3.2956986287211887
+2020,Guangdong–HK–Macao,Inflow-based hydro,-49.389881661691085
+2021,Beijing–Tianjin–Hebei,Wind,6.567615705106378
+2021,Beijing–Tianjin–Hebei,Solar PV,-3.800832556235867
+2021,Beijing–Tianjin–Hebei,Inflow-based hydro,12.78899631151582
+2021,Inner Mongolia,Wind,6.848396736829754
+2021,Inner Mongolia,Solar PV,-1.7297557788598539
+2021,Inner Mongolia,Inflow-based hydro,-14.178984302567976
+2021,Gansu,Wind,1.65700305826888
+2021,Gansu,Solar PV,-0.6558556550697259
+2021,Gansu,Inflow-based hydro,-14.611792109647304
+2021,Ningxia,Wind,4.079771112313635
+2021,Ningxia,Solar PV,-1.168947552892019
+2021,Ningxia,Inflow-based hydro,-14.61179210964726
+2021,Chengdu–Chongqing,Wind,3.1625802671586323
+2021,Chengdu–Chongqing,Solar PV,-2.872068252860893
+2021,Chengdu–Chongqing,Inflow-based hydro,-11.044482210442364
+2021,Guizhou,Wind,-5.016739147836136
+2021,Guizhou,Solar PV,-1.429003564765119
+2021,Guizhou,Inflow-based hydro,-22.363454605035827
+2021,Yangtze River Delta,Wind,9.598926465363999
+2021,Yangtze River Delta,Solar PV,-2.471041280753461
+2021,Yangtze River Delta,Inflow-based hydro,-9.74214829160437
+2021,Guangdong–HK–Macao,Wind,-7.740238714457814
+2021,Guangdong–HK–Macao,Solar PV,7.528609166685563
+2021,Guangdong–HK–Macao,Inflow-based hydro,-70.94534273733169
+2022,Beijing–Tianjin–Hebei,Wind,0.6619936472338495
+2022,Beijing–Tianjin–Hebei,Solar PV,0.870878038371159
+2022,Beijing–Tianjin–Hebei,Inflow-based hydro,45.56082840995448
+2022,Inner Mongolia,Wind,0.5355217496702425
+2022,Inner Mongolia,Solar PV,1.1302433238777665
+2022,Inner Mongolia,Inflow-based hydro,-27.13963858538596
+2022,Gansu,Wind,-2.8147384305157286
+2022,Gansu,Solar PV,-0.4393881589836002
+2022,Gansu,Inflow-based hydro,-29.06079172711117
+2022,Ningxia,Wind,-3.546812941550803
+2022,Ningxia,Solar PV,-0.04260725808539201
+2022,Ningxia,Inflow-based hydro,-29.06079172711116
+2022,Chengdu–Chongqing,Wind,1.8662181874263606
+2022,Chengdu–Chongqing,Solar PV,1.4890238180146786
+2022,Chengdu–Chongqing,Inflow-based hydro,-9.827645107835181
+2022,Guizhou,Wind,7.843230634917653
+2022,Guizhou,Solar PV,3.4010152858246823
+2022,Guizhou,Inflow-based hydro,-25.101122836598222
+2022,Yangtze River Delta,Wind,-3.727916205168047
+2022,Yangtze River Delta,Solar PV,-0.2740149689823057
+2022,Yangtze River Delta,Inflow-based hydro,-57.01088106130794
+2022,Guangdong–HK–Macao,Wind,5.488979192602073
+2022,Guangdong–HK–Macao,Solar PV,-0.8053680442201339
+2022,Guangdong–HK–Macao,Inflow-based hydro,11.344559027804602
+2023,Beijing–Tianjin–Hebei,Wind,4.405189304181967
+2023,Beijing–Tianjin–Hebei,Solar PV,0.6688011877066469
+2023,Beijing–Tianjin–Hebei,Inflow-based hydro,-13.313153825553192
+2023,Inner Mongolia,Wind,4.837039464443205
+2023,Inner Mongolia,Solar PV,0.393919639385798
+2023,Inner Mongolia,Inflow-based hydro,-20.21651372278207
+2023,Gansu,Wind,6.352265040631755
+2023,Gansu,Solar PV,0.1999022615414514
+2023,Gansu,Inflow-based hydro,-17.886494051032287
+2023,Ningxia,Wind,3.2719615893780585
+2023,Ningxia,Solar PV,-1.2105549070747679
+2023,Ningxia,Inflow-based hydro,-17.886494051032297
+2023,Chengdu–Chongqing,Wind,9.820407637747897
+2023,Chengdu–Chongqing,Solar PV,0.04159046222100837
+2023,Chengdu–Chongqing,Inflow-based hydro,-26.092051082650613
+2023,Guizhou,Wind,10.983755466259426
+2023,Guizhou,Solar PV,5.331756497186513
+2023,Guizhou,Inflow-based hydro,-62.04355261976955
+2023,Yangtze River Delta,Wind,1.258221500093648
+2023,Yangtze River Delta,Solar PV,-0.44695220117797474
+2023,Yangtze River Delta,Inflow-based hydro,-54.47738842658253
+2023,Guangdong–HK–Macao,Wind,-5.111419872886969
+2023,Guangdong–HK–Macao,Solar PV,-1.1996849329157677
+2023,Guangdong–HK–Macao,Inflow-based hydro,-33.726656348096526
+2024,Beijing–Tianjin–Hebei,Wind,-3.5571295800030156
+2024,Beijing–Tianjin–Hebei,Solar PV,-3.481216617587768
+2024,Beijing–Tianjin–Hebei,Inflow-based hydro,54.805244862937144
+2024,Inner Mongolia,Wind,-2.331435791868708
+2024,Inner Mongolia,Solar PV,-2.3559373978924047
+2024,Inner Mongolia,Inflow-based hydro,-7.266930437709551
+2024,Gansu,Wind,-3.2347290748014013
+2024,Gansu,Solar PV,-2.675592280342065
+2024,Gansu,Inflow-based hydro,-10.193871162361635
+2024,Ningxia,Wind,-3.117463142615806
+2024,Ningxia,Solar PV,-4.335942984936847
+2024,Ningxia,Inflow-based hydro,-10.193871162361656
+2024,Chengdu–Chongqing,Wind,6.636789130002296
+2024,Chengdu–Chongqing,Solar PV,-0.8973805030565218
+2024,Chengdu–Chongqing,Inflow-based hydro,-6.984490513984076
+2024,Guizhou,Wind,11.579615129329767
+2024,Guizhou,Solar PV,1.5472021735589259
+2024,Guizhou,Inflow-based hydro,-23.63821596363995
+2024,Yangtze River Delta,Wind,4.1998517238850175
+2024,Yangtze River Delta,Solar PV,-2.0059724306093374
+2024,Yangtze River Delta,Inflow-based hydro,-7.360002744147975
+2024,Guangdong–HK–Macao,Wind,8.24279435048021
+2024,Guangdong–HK–Macao,Solar PV,-3.421562613730611
+2024,Guangdong–HK–Macao,Inflow-based hydro,61.3126780866811
+2025,Beijing–Tianjin–Hebei,Wind,7.236104524535225
+2025,Beijing–Tianjin–Hebei,Solar PV,-1.121779167838366
+2025,Beijing–Tianjin–Hebei,Inflow-based hydro,130.8552653074281
+2025,Inner Mongolia,Wind,6.585381797807144
+2025,Inner Mongolia,Solar PV,-0.8730958174602788
+2025,Inner Mongolia,Inflow-based hydro,-19.733007496380907
+2025,Gansu,Wind,2.9787151853193583
+2025,Gansu,Solar PV,-0.38752537324003855
+2025,Gansu,Inflow-based hydro,-25.199376436236744
+2025,Ningxia,Wind,2.906736276587174
+2025,Ningxia,Solar PV,0.37319377170279555
+2025,Ningxia,Inflow-based hydro,-25.19937643623672
+2025,Chengdu–Chongqing,Wind,1.0932910303232957
+2025,Chengdu–Chongqing,Solar PV,0.668033415847491
+2025,Chengdu–Chongqing,Inflow-based hydro,3.264612655883603
+2025,Guizhou,Wind,3.4596930955909544
+2025,Guizhou,Solar PV,1.217619006667392
+2025,Guizhou,Inflow-based hydro,11.815429572609325
+2025,Yangtze River Delta,Wind,11.502444860367067
+2025,Yangtze River Delta,Solar PV,4.256564570438304
+2025,Yangtze River Delta,Inflow-based hydro,-29.008265916308662
+2025,Guangdong–HK–Macao,Wind,4.470310446378156
+2025,Guangdong–HK–Macao,Solar PV,4.258331495461132
+2025,Guangdong–HK–Macao,Inflow-based hydro,-1.0107962541662685

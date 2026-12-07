@@ -1,0 +1,10 @@
+Roboto Regular. Copyright 2011 Google Inc. All Rights Reserved.
+Version 2.001101, 2014. This unmodified font is licensed under the Apache License, Version 2.0.
+SHA-256 f0e5a21bf5c95e4c1bce2be98a3656ebcc6d42a21f41c4e3ebf69dd815702e54.
+
+Roboto Bold. Font data copyright Google 2012.
+Version 1.100141, 2013. This unmodified font is licensed under the Apache License, Version 2.0.
+SHA-256 9287925cae90ac480804094ff0876832065e2db116470da1f524d79ed9c18b70.
+
+Both files identify Roboto as their font family and name the Apache License, Version 2.0,
+in the license metadata. See the accompanying LICENSE-Apache-2.0.txt.

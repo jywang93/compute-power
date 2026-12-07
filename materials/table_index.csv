@@ -1,0 +1,16 @@
+file,analysis
+common_reserve_replay.csv,fixed-scenario historical assessment
+contract_quarters.csv,task delivery by release period
+contract_quarters_reserve.csv,task delivery by release period
+fixed_plan_summary.json,fixed-scenario historical assessment
+full_record_randomization_statistics.csv,full-record randomization
+holdout_folds.csv,blocked historical reserve selection
+holdout_summary.json,blocked historical reserve selection
+holdout_years.csv,blocked historical reserve selection
+matched_balance.csv,matched 13-week periods
+matched_effects.csv,matched 13-week periods
+matched_pairs.csv,matched 13-week periods
+matched_periods.csv,matched 13-week periods
+matched_summary.json,matched 13-week periods
+reserve_requirements_1951_2025.csv,fixed-scenario historical assessment
+resource_compensation_tests.csv,fixed-scenario historical assessment

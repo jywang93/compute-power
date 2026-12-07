@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+materials/recomputed/
+figures/Fig*.png
+figures/Fig*.pdf
+figures/GraphicalAbstract.png
+figures/GraphicalAbstract.pdf
+.DS_Store

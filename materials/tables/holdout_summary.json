@@ -1,0 +1,85 @@
+{
+  "rules": {
+    "K10": {
+      "n_years": 75,
+      "pass_O": 68,
+      "pass_I": 53,
+      "O_only": 15,
+      "I_only": 0,
+      "late_O_per10k": 4.627122857145788,
+      "late_I_per10k": 9.01720509374598,
+      "late_I_minus_O_per10k": 4.390082236600193,
+      "O_gross_avoided_late_per10k": 4.390082236600193,
+      "O_gross_added_late_per10k": 0.0,
+      "O_avoided_late_n_years": 39,
+      "O_added_late_n_years": 0,
+      "K_O_mean": 7.626906348392367,
+      "K_I_mean": 7.02027350227295,
+      "K_O_minus_I_mean": 0.6066328461194166,
+      "K_O_minus_I_pct_B": 2.547063023184715,
+      "same_budget_gain_per10k": 0.0
+    },
+    "K11": {
+      "n_years": 75,
+      "pass_O": 67,
+      "pass_I": 63,
+      "O_only": 4,
+      "I_only": 0,
+      "late_O_per10k": 12.791123800383067,
+      "late_I_per10k": 18.462973714407653,
+      "late_I_minus_O_per10k": 5.671849914024586,
+      "O_gross_avoided_late_per10k": 5.671849914024586,
+      "O_gross_added_late_per10k": 0.0,
+      "O_avoided_late_n_years": 18,
+      "O_added_late_n_years": 0,
+      "K_O_mean": 3.7770489305257797,
+      "K_I_mean": 3.246064943773672,
+      "K_O_minus_I_mean": 0.5309839867521078,
+      "K_O_minus_I_pct_B": 2.229436943962089,
+      "same_budget_gain_per10k": 0.0
+    }
+  },
+  "input_sha256": {
+    "data/climate/annual_reserve_requirements.npy": "ae98081bdb93980d4be9a8961da25524afb13a6179448de9b368ae8fac46716b",
+    "data/climate/weekly_supply_1951_2025.npy": "292562c570d89fc7bb92116b0829e8ef1b8d36de2d1b3eefea1e0ed33959f92e",
+    "data/randomization/annual_reserves.npz": "6526ec008ac70ad0241a1980e38c62f03beb415247123be447769f6fca7037b8",
+    "data/randomization/donor_years.npz": "2e504e6c89a736309bb165ad7561537ae74f72933d6db305da5234fd0710ddbc",
+    "data/reference/task_plan.json": "ca0c96ba41c7e528d117e9ca5a9a547ebd7e4a86da5f27f89f5275798bc74e3c"
+  },
+  "plan_fingerprint": "cdc69b8ceb2b44999199db568e6e7787c56c76b358d93bf0a8b875ed17bec75e",
+  "max_crossfold_donors": 0,
+  "baseline_weekly_B": 23.81695468849901,
+  "annual_tasks": 1190.8477344249504,
+  "year_service": 0.999,
+  "allowed_late_per10k": 10.0,
+  "training_coverage": 0.9,
+  "training_order": "54/60",
+  "n_draws": 512,
+  "permutation_seed_in_source": 2606,
+  "tolerances": {
+    "weekly_budget": 1e-08,
+    "annual_late_tasks": 1e-08,
+    "min_K_check_step": 1e-06,
+    "max_tie_late_volume": 5.3e-07
+  },
+  "validation": {
+    "real_K_checked_per_rule": 75,
+    "mixed_K_checked_per_rule": 38400,
+    "rule_year_rows": 150,
+    "rule_folds": 10,
+    "rule_fold_draw_rows": 5120
+  },
+  "definitions": [
+    "O preserves actual simultaneous national weather years and weekly order. I independently permutes whole regional years within each original 15-year block.",
+    "Each I draw takes rank 54 within the 60 training years. K_I is the median of those 512 draw-specific thresholds. Equal target refers to the training design.",
+    "Holdout years always use the true synchronized supply. K10 pools same-week resources. K11 pools resources, allows 25% of the issue to wait up to two weeks, and prioritizes current rigid work and earliest flexible deadlines.",
+    "Annual late volume counts each unit once at its missed deadline. Each per-10,000 aggregate divides total late volume by the full issued volume of the specified years.",
+    "Positive K_O_minus_I costs more reserve under O. Positive late_I_minus_O means fewer missed units under O. Gross avoided and added metrics both divide by the full group's issued volume.",
+    "The two planning labels give identical dispatch at either common budget. The ex post 14/15 holdout minimum does not enter training or policy selection."
+  ],
+  "limitations": [
+    "Blocked historical generalization of reserve sizing for a fixed engineering plan. Frozen issue profiles were constructed from 2003–2025. Entire-plan prospective validation is outside this experiment.",
+    "Some training years follow tested years. Weather, supply proxy, engineering dispatch and synthetic permutations do not constitute an issued forecast, operating contract, realized load, or monetary benefit.",
+    "The unit is reserve per week. B is the scenario's mean issuance in the first 50 weeks. Show achieved coverage and continuous overdue volume alongside budget differences."
+  ]
+}

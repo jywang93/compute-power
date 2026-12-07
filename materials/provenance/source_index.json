@@ -1,0 +1,86 @@
+[
+  {
+    "packaged_path": "inputs/reference_allocations.csv",
+    "bytes": 1205,
+    "sha256": "6d6e048a27831681c3f86f84da3d35e96e1f47403159e7d2762d47c01f1424b5",
+    "purpose": "BOOK: two normalized engineering scenarios; not measured procurement"
+  },
+  {
+    "packaged_path": "inputs/reference_capacity_factors.csv",
+    "bytes": 827882,
+    "sha256": "331873c82a914f28251a960bb4cf09f4b5e6d87cedb4f389ba5469f1388c5235",
+    "purpose": "SRC_CF: source of fixed 2019–2020 annual-mean CF reference; Beijing-time years"
+  },
+  {
+    "packaged_path": "inputs/provincial_capacity_2019.csv",
+    "bytes": 5343,
+    "sha256": "faa2438c6b9a3d49bc2032171e874b919162af600ddf81cc3b3805cc08a98a26",
+    "purpose": "2019 installed capacity for technology-specific within-hub aggregation"
+  },
+  {
+    "packaged_path": "inputs/province_order.csv",
+    "bytes": 1713,
+    "sha256": "f5d806bc63ff58e5b85ec03b6323c1f944ea438da7df170fc941a4acf5867912",
+    "purpose": "Province order in archived hourly CF arrays"
+  },
+  {
+    "packaged_path": "inputs/lambda_used.npy",
+    "bytes": 320,
+    "sha256": "31715756b1151a6dc326e5a8b44fcf328655d1ddc0ed4bf63a910a64e5ec82a1",
+    "purpose": "Exact 8-by-3 lambda loaded by the final 75-year construction"
+  },
+  {
+    "packaged_path": "inputs/lambda_original.npy",
+    "bytes": 320,
+    "sha256": "31715756b1151a6dc326e5a8b44fcf328655d1ddc0ed4bf63a910a64e5ec82a1",
+    "purpose": "Earlier fixed calibration array inherited without change"
+  },
+  {
+    "packaged_path": "inputs/reference_hub_mean_T.npy",
+    "bytes": 192,
+    "sha256": "8b79522e4c550c61f85decce5708dcf2cc0e89cdf8314b742e0b38c79a71f09c",
+    "purpose": "Fixed hub totals targeted by the 2011–2024 reference calibration"
+  },
+  {
+    "packaged_path": "inputs/three_source_generation_shares.csv",
+    "bytes": 3386,
+    "sha256": "f1e15a4212308f735586f6426af2e333fab9771aa1f2deb53b054b9d0fa67ca6",
+    "purpose": "Archived 2018–2022 generation-share audit; retain scope notes and missing Shanghai hydro"
+  },
+  {
+    "packaged_path": "inputs/reference_calibration_table.csv",
+    "bytes": 2007,
+    "sha256": "08eca7d260935b5583705dabd7479bab9ff6d0111abde8be2bb9ece06ed5abd9",
+    "purpose": "Archived hub mapping and calibration table; printed entries are rounded"
+  },
+  {
+    "packaged_path": "inputs/reference_portfolio_2003_2025.npy",
+    "bytes": 229760,
+    "sha256": "e2d6cb4c9d327b6afdb8b136ba4354973db615bfa5f0ba73a413ecca796d9074",
+    "purpose": "Frozen reference portfolio supplying the mean hydro allocation and task plan"
+  },
+  {
+    "packaged_path": "inputs/province_generation_and_capacity.csv",
+    "bytes": 47795,
+    "sha256": "b34d8c4b7a3486dedf26bf6bcc90af52e240f448e1c47428d1ba0555d96a918c",
+    "purpose": "Archived public wind/solar generation records used by lambda calibration"
+  },
+  {
+    "packaged_path": "inputs/province_hydro_generation.csv",
+    "bytes": 1145,
+    "sha256": "78205194d59d1254a883fbf7eb6ab32c0692150345f55f6e1d88f12d055eab47",
+    "purpose": "Archived provincial yearbook hydro generation used by lambda calibration"
+  },
+  {
+    "packaged_path": "inputs/public_rack_shares.csv",
+    "bytes": 532,
+    "sha256": "e9dc7f99da7a0518cf88f12ce32841bff3316aad3ad4b6f5e2ff29085ec3731d",
+    "purpose": "Public rack-share input to the original normalized scenario"
+  },
+  {
+    "packaged_path": "inputs/reference_provincial_monthly_generation.csv",
+    "bytes": 278269,
+    "sha256": "1a935c5ae2609966ed06538bbf3f5a640809ea426afe50cd7537622a46a0ba3b",
+    "purpose": "Original source of the 2019 wind/solar reference totals in transfer_contract.load"
+  }
+]
